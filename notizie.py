@@ -24,6 +24,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 QUI = Path(__file__).resolve().parent
 USCITA = QUI / "notizie"
@@ -192,7 +193,9 @@ def main():
         return
     trovate.sort(key=lambda v: (-v["punti"], v["data"]), reverse=False)
     USCITA.mkdir(exist_ok=True)
-    oggi = datetime.now().strftime("%Y-%m-%d")
+    # la data del file in ora italiana, la stessa di idee.py: sul server di GitHub l'ora è UTC e a mezzanotte
+    # i due script vedevano due giorni diversi (02/12/2026, idee del giorno mai scritte)
+    oggi = datetime.now(ZoneInfo("Europe/Rome")).strftime("%Y-%m-%d")
     (USCITA / f"{oggi}.json").write_text(json.dumps(trovate, ensure_ascii=False, indent=1))
     righe = [f"# Notizie dell'energia, ultimi {a.giorni} giorni (raccolte il {oggi})", "",
              f"{len(trovate)} notizie da {sum(1 for s in stato if s.startswith('✓'))} fonti. Le prime 25 per punteggio.", ""]
