@@ -1,0 +1,2441 @@
+[
+ {
+  "titolo": "German grid operators connect 2.1 GW of large-scale batteries in 2026",
+  "link": "https://www.ess-news.com/2026/12/03/german-grid-operators-connect-2-1-gw-of-large-scale-batteries-in-2026/",
+  "data": "2026-12-03T11:30:00+00:00",
+  "sommario": "Mitnetz leads Germany’s grid operators with 750 MW of connected battery storage capacity, while LEW Verteilnetz has the highest ratio of battery storage to installed solar and wind generation capacity. The post German grid operators connect 2.1 GW of large-scale batteries in 2026 appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 25
+ },
+ {
+  "titolo": "Australia could unlock 8 GW of cost-effective demand flexibility by 2035",
+  "link": "https://www.ess-news.com/2026/12/03/australia-could-unlock-8-gw-of-cost-effective-demand-flexibility-by-2035/",
+  "data": "2026-12-03T10:00:00+00:00",
+  "sommario": "Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) estimates that vehicle-to-grid (V2G) technology, home batteries and EV charging could provide more than 8,000 MW of cost-effective capacity across the National Electricity Market (NEM) by 2035. The post Australia could unlock 8 GW of cost-effective demand flexibility by 2035 appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 22
+ },
+ {
+  "titolo": "Brazil’s first battery capacity auction awards 2.17 GW at 53.58% discount",
+  "link": "https://www.ess-news.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
+  "data": "2026-12-03T07:45:00+00:00",
+  "sommario": "Brazil's first capacity reserve auction for battery energy storage systems (BESS) awarded 2.17 GW of power availability across 69 projects, at an average fixed revenue of BRL 817,036 ($146,150)/MW per year, while a second auction open to imported systems is scheduled for Dec. 4. The post Brazil’s first battery capacity auction awards 2.17 GW at 53.58% discount appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 19
+ },
+ {
+  "titolo": "Synergy VPP delivers 30 MW to Western Australia’s grid",
+  "link": "https://www.ess-news.com/2026/12/03/synergy-vpp-delivers-30-mw-to-western-australias-grid/",
+  "data": "2026-12-03T08:30:00+00:00",
+  "sommario": "Synergy has coordinated more than 7,000 residential batteries through a virtual power plant (VPP) on Australia's South West Interconnected System (SWIS), delivering up to 30 MW of additional power during the evening peak. The post Synergy VPP delivers 30 MW to Western Australia’s grid appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 18
+ },
+ {
+  "titolo": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
+  "link": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
+  "data": "2026-12-02T09:21:29+00:00",
+  "sommario": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French Guiana.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 17
+ },
+ {
+  "titolo": "German battery trader, IPP target 3 GW of Italian storage contracts",
+  "link": "https://www.ess-news.com/2026/12/02/german-battery-trader-ipp-target-3-gw-of-italian-storage-contracts/",
+  "data": "2026-12-02T16:45:00+00:00",
+  "sommario": "German battery trader Entrix and independent power producer (IPP) Nadara have launched a joint route to market for Italian battery storage, from grid registration to trading and tolling contracts, and aim to sign up more than 3 GW by 2029. The post German battery trader, IPP target 3 GW of Italian storage contracts appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 17
+ },
+ {
+  "titolo": "Kyon Energy plans 146.5 MW battery in Germany by end 2027",
+  "link": "https://www.ess-news.com/2026/12/03/kyon-energy-plans-146-5-mw-battery-in-germany-by-end-2027/",
+  "data": "2026-12-03T13:00:00+00:00",
+  "sommario": "Kyon Energy is developing a 146.5 MW/296 MWh battery energy storage system (BESS) in Husum, northern Germany, with commissioning scheduled for the end of 2027. The post Kyon Energy plans 146.5 MW battery in Germany by end 2027 appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 17
+ },
+ {
+  "titolo": "South Korean battery maker ships first US-made LFP storage system",
+  "link": "https://www.ess-news.com/2026/12/03/south-korean-battery-maker-ships-first-us-made-lfp-storage-system/",
+  "data": "2026-12-03T09:15:00+00:00",
+  "sommario": "Samsung SDI has started shipping its first US-made lithium iron phosphate (LFP) energy storage system from its Indiana joint venture with Stellantis, giving the South Korean battery maker US production of both LFP and nickel-based storage batteries. The post South Korean battery maker ships first US-made LFP storage system appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 16
+ },
+ {
+  "titolo": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+  "link": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+  "data": "2026-12-03T11:45:32+00:00",
+  "sommario": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange using the NVIDIA DSX Flex protocol.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 15
+ },
+ {
+  "titolo": "French Guiana space center to add 18 MW/40 MWh battery storage system",
+  "link": "https://www.ess-news.com/2026/12/03/french-guiana-space-center-to-add-18-mw-40-mwh-battery-storage-system/",
+  "data": "2026-12-03T12:15:00+00:00",
+  "sommario": "Saft will supply eight battery containers for the Guiana Space Centre, connecting the 18 MW/40 MWh system to existing solar installations to reduce reliance on thermal generation and support power supply during launch operations. The post French Guiana space center to add 18 MW/40 MWh battery storage system appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 15
+ },
+ {
+  "titolo": "Factorial secures another major partner for solid-state batteries",
+  "link": "https://www.electrive.com/2026/12/02/factorial-secures-another-major-partner-for-solid-state-batteries/",
+  "data": "2026-12-02T09:09:07+00:00",
+  "sommario": "US battery developer Factorial Energy has announced it has signed a development agreement with \"another of the world's top ten automakers\" without disclosing the company concerned. The battery maker says the collaboration focuses on the sulfide-based solid-state battery Solstice, which is expected to achieve an energy density of up to 450 Wh/kg.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 14
+ },
+ {
+  "titolo": "INFODATA ENERGIA",
+  "link": "https://www.qualenergia.it/pro/documenti/quota-rinnovabili-4-9-21-31-pun-5-9-21-e-mwh-11309-petrolio-wti-b-6929-co2-3-9-21-e-ton-6133/",
+  "data": "2026-12-03T05:15:00+00:00",
+  "sommario": "SOMMARIO Rinnovabili elettriche: dati giornalieri, settimanali, mensili Prezzo unico nazionale (PUN) ed esteri Prezzi petrolio e gas Prezzi CO2 e certificati bianchi Potenza rinnovabile elettrica Mercato fotovoltaico ed eolico globale Consumi gas naturale Italia Dati climatici e temperature FONTI RINNOVABILI Dati del giorno: Domanda elettrica: 1054,1 GWh (mer 2 dic) Rinnovabili elettriche: 310,8 G",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 14
+ },
+ {
+  "titolo": "Brazil solar market to contract 30% as battery storage grows 70%",
+  "link": "https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70/",
+  "data": "2026-12-03T15:45:00+00:00",
+  "sommario": "Brazil is forecast to add nearly 7 GW of solar capacity in 2027, while energy storage installations are expected to reach 3.8 GW cumulatively, according to the Brazilian Photovoltaic Solar Energy Association (Absolar). The post Brazil solar market to contract 30% as battery storage grows 70% appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 14
+ },
+ {
+  "titolo": "SK On reportedly secures additional VW battery order",
+  "link": "https://www.electrive.com/2026/12/02/sk-on-reportedly-secures-additional-vw-battery-order/",
+  "data": "2026-12-02T13:29:14+00:00",
+  "sommario": "The South Korean battery manufacturer SK On has secured another order to supply electric vehicle batteries to Volkswagen, according to a South Korean EV news site. The cells are to be produced at the Komárom 2 plant in Hungary, which is now reportedly operating at over 80 per cent capacity.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 13
+ },
+ {
+  "titolo": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+  "link": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
+  "data": "2026-12-03T09:52:00+00:00",
+  "sommario": "The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 12
+ },
+ {
+  "titolo": "Hithium presents energy storage solutions for AIDC and other markets at RE+ 26",
+  "link": "https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26/",
+  "data": "2026-12-03T10:00:00+00:00",
+  "sommario": "In an interview at RE+ 26, HiTHIUM Product Manager Zetian Xu said that while sodium-ion battery technology will play an important role as the energy storage market grows, it will not replace lithium-ion technology. The company presented its energy storage solutions at the trade show, which was held in Las Vegas, Nevada. The post Hithium presents energy storage solutions for AIDC and other markets ",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 12
+ },
+ {
+  "titolo": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
+  "link": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
+  "data": "2026-12-02T09:20:11+00:00",
+  "sommario": "BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 11
+ },
+ {
+  "titolo": "CATL expands electric aviation push with Vision Aero eVTOL battery deal",
+  "link": "https://cnevpost.com/2026/12/03/catl-vision-aero-evtol-battery-deal/",
+  "data": "2026-12-03T11:29:46+00:00",
+  "sommario": "CATL becomes Vision Aero's exclusive battery partner to supply aviation power batteries for its passenger and cargo eVTOL aircraft. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 11
+ },
+ {
+  "titolo": "In Spagna la svolta a destra riapre la partita del nucleare e del clima",
+  "link": "https://www.qualenergia.it/articoli/spagna-svolta-destra-riapre-partita-nucleare-clima/",
+  "data": "2026-12-03T13:00:32+00:00",
+  "sommario": "La vittoria della destra alle elezioni politiche spagnole del 29 novembre apre la strada alla cancellazione del calendario di chiusura delle centrali nucleari e alla revisione degli obiettivi energetici e climatici al 2030, senza che ciò implichi una battuta d’arresto per le rinnovabili, sostenute anche dai loro costi competitivi di generazione. Il Partito Popolare (PP) […] The post In Spagna la s",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 11
+ },
+ {
+  "titolo": "Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox",
+  "link": "https://www.pv-magazine.com/2026/12/03/marstek-pushes-plug-in-batteries-into-three-phase-whole-home-systems-with-new-smartbox/",
+  "data": "2026-12-03T13:45:00+00:00",
+  "sommario": "Marstek continues its efforts to be one of the highest value offerings in residential storage, while fielding installer scrutiny over after-sales support following rapid Black Friday sales volumes. The post Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 11
+ },
+ {
+  "titolo": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+  "link": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
+  "data": "2026-12-04T03:44:13+00:00",
+  "sommario": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 11
+ },
+ {
+  "titolo": "Reti elettriche, la flessibilità riduce i costi, ma la sicurezza ha un prezzo",
+  "link": "https://www.pv-magazine.it/2026/12/03/reti-elettriche-la-flessibilita-riduce-i-costi-ma-la-sicurezza-ha-un-prezzo/",
+  "data": "2026-12-03T05:34:00+00:00",
+  "sommario": "Un modello che coordina rinnovabili, batterie, auto elettriche e consumi flessibili riduce fino al 2,15% la funzione di costo in una rete simulata. Con l’aumento dell’incertezza, però, cresce il costo della sicurezza.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 10
+ },
+ {
+  "titolo": "Rinnovabili: Pichetto è per alzare il target 2030, ma siamo già in ritardo di 3 anni",
+  "link": "https://www.qualenergia.it/articoli/rinnovabili-pichetto-alzare-target-2030-ma-ritardo-3-anni-attuale/",
+  "data": "2026-12-03T08:00:19+00:00",
+  "sommario": "Gli 80 GW di nuova potenza da rinnovabili che l’Italia dovrebbe aggiungere tra il 2021 e il 2030 sono ormai pochi, secondo il ministro dell’Ambiente e della Sicurezza energetica Gilberto Pichetto. Peccato che, al ritmo delle installazioni degli ultimi tre anni, anche secondo le stime di Legambiente arriveremmo a centrare questo obiettivo con oltre tre […] The post Rinnovabili: Pichetto è per alzar",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 10
+ },
+ {
+  "titolo": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
+  "link": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
+  "data": "2026-12-03T14:49:53+00:00",
+  "sommario": "The first UK battery-swapping hubs from Octopus Energy and CATL’s Swaptopus venture are planned for 2027. Swapping a depleted pack for a charged one in minutes is the obvious attraction. The larger proposition is that freight operators could buy the truck and purchase battery access and electricity as a service, ... [continued] The post CATL and Octopus Want Trucking Fleets to Stop Buying Batterie",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 10
+ },
+ {
+  "titolo": "African solar is soaring",
+  "link": "https://www.pv-magazine.com/2026/12/04/african-solar-is-soaring/",
+  "data": "2026-12-04T05:00:00+00:00",
+  "sommario": "African solar is growing quickly, and pretty much everywhere. Solar capacity of 17 GW will be installed in Africa in 2026, according to think tank Ember, up 45% year on year and – crucially – far greater than official deployment data will record.... The post African solar is soaring appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 10
+ },
+ {
+  "titolo": "Arriva joins Enel X virtual power plant with nine electric bus depots",
+  "link": "https://www.electrive.com/2026/12/02/arriva-joins-enel-x-virtual-power-plant-with-nine-electric-bus-depots/",
+  "data": "2026-12-02T15:37:45+00:00",
+  "sommario": "In the UK, public transport provider Arriva and charging and energy company Enel X are enrolling nine depots into a virtual power plant (VPP), using electric bus charging to supply 12MW of demand response for the British grid. Around 75 per cent of Arriva's electric bus fleet will charge responsively to support grid functionality.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "Transmission lines are the big winner of new permitting reform bill",
+  "link": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+  "data": "2026-12-02T16:00:00-05:00",
+  "sommario": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief barrier to unleashing solar, wind, and energy storage. And the Bipartisan…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "Tutti gli articoli della Rubrica “Energie dall’Europa”",
+  "link": "https://www.qualenergia.it/pro/documenti/tutti-gli-articoli-della-rubrica-energie-dalleuropa/",
+  "data": "2026-12-03T05:00:00+00:00",
+  "sommario": "RUBRICA “ENERGIE DALL’EUROPA” 3 dic 26 – Innovation Fund Day: via ai nuovi bandi per decarbonizzare le industrie (scadenze varie: da febbraio a settembre 2027) 13 nov 26 – Enhanced electric operation and battery durability (scadenza: 17 aprile 2027) 13 nov 26 – Data-driven circular economy for e-mobility ecosystem (scadenza: 17 aprile 2027) 13 nov 26 –Demonstration […] The post Tutti gli articoli ",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 9
+ },
+ {
+  "titolo": "Agevolazioni alle imprese artigiane piemontesi anche per mezzi elettrici",
+  "link": "https://www.qualenergia.it/pro/documenti/agevolazioni-alle-imprese-artigiane-piemontesi-anche-per-mezzi-elettrici/",
+  "data": "2026-12-03T06:00:15+00:00",
+  "sommario": "Finanziamento agevolato e contributo a fondo perduto alle MPMI artigiane (micro, piccole e medie imprese) della Regione Piemonte. Sono ammesse anche le spese per macchinari e impianti di servizio, automezzi per trasporto di cose alimentati a combustibili alternativi, opere edili (Fondo unico competitività – Linea A). Importo: n.d. Scadenza: n.d. Bando (pdf) Per informazioni: Regione […] The post A",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 9
+ },
+ {
+  "titolo": "VIDEO: Choosing and negotiating with your BESS optimiser",
+  "link": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+  "data": "2026-12-03T07:48:51+00:00",
+  "sommario": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "Innovation Fund Day: via ai nuovi bandi per decarbonizzare le industrie",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/d-day-decarbonizzazione-via-nuovi-bandi-innovation-fund-ue/",
+  "data": "2026-12-03T09:30:56+00:00",
+  "sommario": "La Commissione europea apre oggi (giovedì 3 dicembre) in contemporanea i cinque bandi dell’Innovation Fund 2026, con una dotazione complessiva fino a 5,2 miliardi di euro. Per chi lavora sulla decarbonizzazione dell’industria è la data cerchiata in rosso dell’anno: il “D-Day”, o meglio, l’“Innovation Fund Day 2026”. Arriva il giorno dopo la pubblicazione dei contratti […] The post Innovation Fund ",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 9
+ },
+ {
+  "titolo": "Japan’s aging solar fleet should add batteries before FIT support ends",
+  "link": "https://www.pv-magazine.com/2026/12/03/japans-aging-solar-fleet-should-add-batteries-before-fit-support-ends/",
+  "data": "2026-12-03T10:30:00+00:00",
+  "sommario": "Japanese solar plants coming off their 20-year feed-in tariffs (FITs) can stay profitable if they sell power at JPY 12 ($0.075)/kWh or more, but adding batteries to lift returns will pay off only if owners act while subsidy payments still have years to run, says Tokyo-based think tank Mitsubishi Research Institute. The post Japan’s aging solar fleet should add batteries before FIT support ends app",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "EU signs grant agreements with five hydrogen projects",
+  "link": "https://www.pv-magazine.com/2026/12/03/eu-signs-grant-agreements-with-five-hydrogen-projects/",
+  "data": "2026-12-03T15:00:00+00:00",
+  "sommario": "The projects will receive a combined €271 million ($293 million) in EU funding and install over 138 MW of electrolyzer capacity. The post EU signs grant agreements with five hydrogen projects appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "Enphase, Vistra launch Texas home battery VPP with bill credits",
+  "link": "https://www.ess-news.com/2026/12/03/enphase-vistra-launch-texas-home-battery-vpp-with-bill-credits/",
+  "data": "2026-12-03T15:00:00+00:00",
+  "sommario": "A TXU Energy pilot offers $35 monthly credits for each Enphase battery enrolled in its virtual power plant (VPP), while a separate prepaid lease is designed to convert to loan financing after five years. The post Enphase, Vistra launch Texas home battery VPP with bill credits appeared first on Energy Storage .",
+  "fonte": "ESS News",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+  "link": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+  "data": "2026-12-03T15:35:06+00:00",
+  "sommario": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 9
+ },
+ {
+  "titolo": "La CER del Luinese supera 1 MW di fotovoltaico con 108 nuovi impianti",
+  "link": "https://www.pv-magazine.it/2026/12/02/la-cer-del-luinese-supera-1-mw-di-fotovoltaico-con-108-nuovi-impianti/",
+  "data": "2026-12-02T11:08:46+00:00",
+  "sommario": "La comunità energetica della provincia di Varese raggiunge il traguardo annunciato nell’aprile 2025. Entrambe le configurazioni sono qualificate dal GSE e la CER propone ora pensiline fotovoltaiche nei parcheggi comunali.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 8
+ },
+ {
+  "titolo": "Italy’s low BESS floor and toll levels mean merchant will be popular long-term play",
+  "link": "https://www.energy-storage.news/italy-low-bess-floor-toll-levels-mean-merchant-popular-long-term-play/",
+  "data": "2026-12-02T11:39:38+00:00",
+  "sommario": "The offtake structures for BESS in Italy offer some of the lowest prices in Europe, meaning most investors are likely to go for a more merchant strategy, operators said.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "A Busier Electric Barge Can Displace 2.8 Times the Diesel for €200,000 More",
+  "link": "https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/",
+  "data": "2026-12-02T14:03:58+00:00",
+  "sommario": "The easiest inland freight vessel to electrify may be the wrong one to start with. A short port shuttle returns to familiar terminals, consumes relatively little energy and needs modest charging arrangements. A barge working between major ports needs larger batteries and more careful coordination. Yet my modeling finds that ... [continued] The post A Busier Electric Barge Can Displace 2.8 Times th",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "CPCA estimates China November NEV wholesale sales at 1.85 million as exports support growth",
+  "link": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
+  "data": "2026-12-02T14:04:23+00:00",
+  "sommario": "BYD, Geely Auto and Chery ranked as the top 3 automakers by NEV wholesale sales, with strong exports continuing to offset weakness in the domestic retail market. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
+  "link": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
+  "data": "2026-12-02T15:25:24+00:00",
+  "sommario": "Toyota’s electric Highlander will be its first vehicle equipped with EV batteries produced in the US. The 2028 Toyota Highlander EV will go on sale next year with an estimated range of up to 315 miles. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "Do data centers drive up energy prices? Well, it depends",
+  "link": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+  "data": "2026-12-02T19:53:31+00:00",
+  "sommario": "Colin Gibbs, SVP at grid-edge analytics company Sense, examines the relationship between data centers and energy prices in an interview with Factor This.",
+  "fonte": "Renewable Energy World",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "BANDI E APPALTI – Abbonati a QualEnergia.it PRO",
+  "link": "https://www.qualenergia.it/pro/documenti/bandi-e-appalti-promo/",
+  "data": "2026-12-02T23:30:35+00:00",
+  "sommario": "Sommario BANDI E APPALTI DEL GIORNO I nuovi bandi e finanziamenti locali, regionali e nazionali e gare d’appalto per fornitura di beni e servizi su energia, edilizia, rinnovabili, efficienza energetica, mobilità sostenibile. Il giorno 27 novembre pubblicati 5 bandi (Lombardia, Friuli V.G., Sardegna) per oltre 3 milioni di euro. BANDI E AGEVOLAZIONI NAZIONALI Archivio bandi […] The post BANDI E APP",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 8
+ },
+ {
+  "titolo": "BANDI E APPALTI",
+  "link": "https://www.qualenergia.it/pro/documenti/archivio-bandi/",
+  "data": "2026-12-03T05:00:00+00:00",
+  "sommario": "Sommario BANDI E APPALTI DEL GIORNO I nuovi bandi e finanziamenti locali, regionali e nazionali e gare d’appalto per fornitura di beni e servizi su energia, edilizia, rinnovabili, efficienza energetica, mobilità sostenibile. Il giorno 3 dicembre pubblicati 4 bandi (Piemonte, Liguria, Veneto, Abruzzo) per oltre 20 milioni di euro. BANDI E AGEVOLAZIONI NAZIONALI Archivio dei […] The post BANDI E APP",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 8
+ },
+ {
+  "titolo": "Case study: Delivering grid‑scale renewable power through integrated HVDC transmission at SunZia Wind",
+  "link": "https://www.renewableenergyworld.com/wind-power/case-study-delivering-grid-scale-renewable-power-through-integrated-hvdc-transmission-at-sunzia-wind/",
+  "data": "2026-12-03T11:00:00+00:00",
+  "sommario": "SunZia's scale, geographic reach and technical complexity demanded more than a traditional project delivery approach. Success depended on integrating wind generation, transmission infrastructure, grid controls and regulatory compliance into a single coordinated strategy rather than treating them as separate workstreams.",
+  "fonte": "Renewable Energy World",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "Plenitude spiega progetto fotovoltaico da 30 MW in Kazakistan: 41.000 pannelli Trina, 82 inverter Sungrow",
+  "link": "https://www.pv-magazine.it/2026/12/03/plenitude-spiega-progetto-fotovoltaico-da-30-mw-in-kazakistan-41-000-pannelli-trina-82-inverter-sungrow/",
+  "data": "2026-12-03T11:26:56+00:00",
+  "sommario": "\"I componenti sono stati acquistati direttamente dai fornitori, Sungrow e Trina, tramite un contratto EPC (Engineering Procurement and Construction)\", ha detto Plenitude a pv magazine Italia .",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 8
+ },
+ {
+  "titolo": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
+  "link": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
+  "data": "2026-12-03T12:45:00+00:00",
+  "sommario": "The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027. The post Vietnam targets 5.6 GW of new rooftop solar by end of 2027 appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "China November NEV retail sales fall 10%, penetration exceeds 70% for first time, preliminary CPCA data shows",
+  "link": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+  "data": "2026-12-03T14:56:04+00:00",
+  "sommario": "China's passenger NEV retail sales stood at 1.189 million units in November, according to CPCA preliminary data, marking the 11th consecutive month of year-on-year declines. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+  "link": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+  "data": "2026-12-03T16:20:21+00:00",
+  "sommario": "State plans to tighten data center approval process",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 8
+ },
+ {
+  "titolo": "Rinnovabili, nasce Meridius con focus sull’Italia e un budget da 80 milioni",
+  "link": "https://www.ilsole24ore.com/art/rinnovabili-nasce-meridius-focus-sull-italia-e-budget-80-milioni-AJwzYXbC",
+  "data": "2026-12-04T05:02:02+00:00",
+  "sommario": "Iniziativa dei francesi di Andera Partners con il family office libanese collegato a Indevco. Già in portafoglio impianti solari per 212 MW",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 8
+ },
+ {
+  "titolo": "Main control room ready for use at Xudabao 1",
+  "link": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
+  "data": "2026-12-02T09:57:21+00:00",
+  "sommario": "The main control room and its auxiliary facilities at unit 1 of the Xudabao nuclear power plant in Liaoning Province have been fully installed, and related equipment is functioning normally and operating well, China National Nuclear Corporation announced.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
+  "link": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
+  "data": "2026-12-02T13:53:37+00:00",
+  "sommario": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah Bayatli, president of OCI Energy.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "Entrix e Nadara creano piattaforma per road-to-market di asset BESS in Italia",
+  "link": "https://www.pv-magazine.it/2026/12/02/entrix-e-nadar-creano-piattaforma-per-road-to-market-di-asset-bess-in-italia/",
+  "data": "2026-12-02T14:48:19+00:00",
+  "sommario": "Le condizioni commerciali vengono concordate caso per caso, hanno spiegato le società a pv magazine Italia . \"Non divulghiamo i dettagli finanziari della partnership né quelli degli accordi con i clienti\", hanno aggiunto.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 7
+ },
+ {
+  "titolo": "Welsh government to invest £30 million in charging infrastructure",
+  "link": "https://www.electrive.com/2026/12/02/welsh-government-to-invest-30-million-in-charging-infrastructure/",
+  "data": "2026-12-02T17:30:00+00:00",
+  "sommario": "To increase the adoption of electric vehicles across Wales, the Welsh government has announced plans to invest £30 million in charging infrastructure over the next three years. Drivers of electric cars in Wales should have improved access to electric vehicle charging points. Providing charging infrastructure in rural areas faces greater hurdles than urban areas and along main routes.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
+  "link": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring/",
+  "data": "2026-12-02T23:12:44+00:00",
+  "sommario": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "Liguria: incentivi per progetti di ricerca e innovazione anche in ambito energetico",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/liguria-incentivi-progetti-ricerca-innovazione-ambito-energetico/",
+  "data": "2026-12-03T07:55:20+00:00",
+  "sommario": "La Regione Liguria mette a disposizione 10 milioni di euro per sostenere progetti collaborativi di ricerca industriale e sviluppo sperimentale. Tra gli ambiti di intervento previsti dal bando (allegato in fondo) rientrano anche le tecnologie energetiche, in riferimento all’efficienza energetica, all’elettrificazione e allo sviluppo di sistemi per la generazione e la conversione dell’energia. La mi",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 7
+ },
+ {
+  "titolo": "Euro 7, le batterie delle auto elettriche devono dimostrare di durare almeno 8 anni",
+  "link": "https://www.rinnovabili.it/mobilita/automotive/euro-7-cosa-cambia-per-le-batterie-delle-elettriche/",
+  "data": "2026-12-03T08:04:10+00:00",
+  "sommario": "Soglie minime di capacità residua per le batterie delle elettriche e ibride plug-in. Regolati per la prima volta anche il particolato dei freni e il passaporto ambientale del veicolo. L'articolo Euro 7, le batterie delle auto elettriche devono dimostrare di durare almeno 8 anni proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 7
+ },
+ {
+  "titolo": "ContourGlobal avvia costruzione di due impianti in Sicilia per 43 MW",
+  "link": "https://www.pv-magazine.it/2026/12/03/contourglobal-avvia-costruzione-di-due-impianti-in-sicilia-per-43-mw/",
+  "data": "2026-12-03T15:33:54+00:00",
+  "sommario": "\"Limes 13 rappresenta il primo progetto greenfield utility-scale di ContourGlobal in costruzione in Italia e adotta una configurazione agrivoltaica\", spiega la società di KKR.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 7
+ },
+ {
+  "titolo": "Second San'ao unit achieves first criticality",
+  "link": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+  "data": "2026-12-03T15:41:16+00:00",
+  "sommario": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "Zoomlion presents electric cranes and construction machinery",
+  "link": "https://www.electrive.com/2026/12/03/zoomlion-presents-electric-cranes-and-construction-machinery/",
+  "data": "2026-12-03T16:00:00+00:00",
+  "sommario": "Chinese construction machinery manufacturer Zoomlion has presented several electric machines for the construction industry, port operations, and mining at bauma China. These include a 300-ton electric crawler crane with a 400-kWh battery and an electric concrete pump truck.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 7
+ },
+ {
+  "titolo": "Fully electric cars just outsold gas cars over a year in an EU first",
+  "link": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+  "data": "2026-12-02T07:00:00+00:00",
+  "sommario": "Battery electric cars have been outselling gas cars month after month in the European Union (EU). Now they’ve pulled ahead over a full 12 months for the first time. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
+  "link": "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026/",
+  "data": "2026-12-02T07:46:29+00:00",
+  "sommario": "Chery Group sold 274,851 vehicles in November and exported 183,599, bringing its year-to-date exports close to 2 million. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+  "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
+  "data": "2026-12-02T10:46:32-05:00",
+  "sommario": "“The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,” Rep. Josh Harder, D-Calif., told Utility Dive.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get",
+  "link": "https://insideevs.com/news/817531/bmw-i3l-base-lfp-china/",
+  "data": "2026-12-02T14:22:22+00:00",
+  "sommario": "The i3 30L starts at $37,300 in China and claims 440 miles of range on the local test cycle from its 77-kWh LFP battery.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Da Leonardo 160 milioni sui siti di Pomigliano e Nola",
+  "link": "https://www.ilsole24ore.com/art/da-leonardo-160-milioni-siti-pomigliano-e-nola-AJeBcpZC",
+  "data": "2026-12-03T09:02:02+00:00",
+  "sommario": "Oltre 160 milioni di euro di investimenti e più di 300 assunzioni entro il 2030. Leonardo rilancia gli stabilimenti aeronautici di Pomigliano d’Arco e Nola con un piano che ridistribuisce...",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "FER X definitivo: GSE pubblica i bandi della prima procedura competitiva",
+  "link": "https://www.rinnovabili.it/energia/fotovoltaico/fer-x-definitivo-gse-pubblica-i-bandi-della-prima-procedura-competitiva/",
+  "data": "2026-12-03T09:48:34+00:00",
+  "sommario": "Pubblicati i bandi GSE per la prima asta del FER-X a regime. Offerte trasmissibili dal 7 al 17 dicembre 2026 L'articolo FER X definitivo: GSE pubblica i bandi della prima procedura competitiva proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "I bandi del Fer X Definitivo",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/bandi-fer-x-definitivo/",
+  "data": "2026-12-03T10:00:42+00:00",
+  "sommario": "È arrivata ieri, 2 dicembre, la pubblicazione da parte del Gse dei bandi relativi alla prima procedura competitiva nell’ambito del Fer X Definitivo (DM 18 giugno 2026) su eolico, fotovoltaico e fotovoltaico Nzia. I documenti, disponibili in basso, contengono dettagli su tempistiche e modalità di partecipazione, prezzi di esercizio, contingenti di potenza e, per gli […] The post I bandi del Fer X D",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "La Commissione UE propone una revisione del quadro di sicurezza energetica",
+  "link": "https://www.rinnovabili.it/mercato/politiche-e-normativa/stoccaggio-del-gas-revisione-quadro-sicurezza-energetica/",
+  "data": "2026-12-03T12:17:02+00:00",
+  "sommario": "Bruxelles propone di aggiornare il sistema, privilegiando diesel e jet fuel. L'articolo La Commissione UE propone una revisione del quadro di sicurezza energetica proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+  "link": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
+  "data": "2026-12-03T12:20:44+00:00",
+  "sommario": "Ofgem expected to provide a final decision on the plans in 2028",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+  "link": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+  "data": "2026-12-03T12:26:12+00:00",
+  "sommario": "SB Energy in talks to borrow billions of dollars to support the data center’s build out",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Daimler Truck expands commercial EV service network",
+  "link": "https://www.electrive.com/2026/12/03/daimler-truck-expands-commercial-ev-service-network/",
+  "data": "2026-12-03T12:30:00+00:00",
+  "sommario": "Daimler Truck is expanding its own sales and service network in Europe. By 2030, the number of locations is set to grow by around 60 per cent compared to 2024. New and modernized commercial vehicle centres will be designed from the outset for the sales and service of battery-electric trucks and buses.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Mercato elettrico: tra volatilità, riforme e il nodo comunità energetiche",
+  "link": "https://www.rinnovabili.it/mercato/premium/mercato-elettrico-volatilita-riforme-comunita-energetiche/",
+  "data": "2026-12-03T12:55:03+00:00",
+  "sommario": "All'11° SolarForum di ITALIA SOLARE il confronto su autoconsumo, condivisione dell’energia, contratti di fornitura e PPA L'articolo Mercato elettrico: tra volatilità, riforme e il nodo comunità energetiche proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "Solar set to overtake coal in 2034 and gas in 2035, say analysts",
+  "link": "https://www.pv-magazine.com/2026/12/03/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts/",
+  "data": "2026-12-03T13:30:00+00:00",
+  "sommario": "Global solar generation could double by 2032 and overtake coal and gas by 2035, with grids and electrification accounting for more than half of up to $189 trillion in transition investment to 2060, says energy research firm Wood Mackenzie. The post Solar set to overtake coal in 2034 and gas in 2035, say analysts appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+  "link": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+  "data": "2026-12-03T14:25:45+00:00",
+  "sommario": "Bitcoin crashed to about $51,000 on Thursday, and the two Elon Musk companies that still keep it on their balance sheets are taking a big hit. At that price, Tesla and SpaceX’s combined 30,221 BTC are worth about $1.55 billion, down from $2.54 billion at the end of September. That’s nearly $1 billion gone in nine weeks. And Tesla is now on track for a Q4 bitcoin loss worth more than half of its la",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Reti elettriche, il 30% delle rendite da congestione agli investimenti",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/reti-elettriche-30-rendite-congestione-investimenti/",
+  "data": "2026-12-03T14:30:50+00:00",
+  "sommario": "I gestori delle reti elettriche dovranno destinare progressivamente fino al 30% delle rendite da congestione transfrontaliere a nuovi progetti finalizzati a ridurre i colli di bottiglia. È una delle misure più importanti dell’accordo preliminare raggiunto mercoledì 2 dicembre tra il Parlamento e il Consiglio Ue sulla revisione del regolamento Ten-E (Trans-European Network for Energy), che […] The ",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
+  "link": "https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/",
+  "data": "2026-12-03T14:48:09+00:00",
+  "sommario": "Liam Critchley takes a deep dive into US-based startup Group 14's silicon anode technology, now being produced at commercial scale.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Psa Italy, crescono i container nei terminal del gruppo",
+  "link": "https://www.ilsole24ore.com/art/psa-italy-crescono-container-terminal-gruppo-AJBDgzaC",
+  "data": "2026-12-03T14:48:46+00:00",
+  "sommario": "Psa Italy, la società italiana del terminalista internazionale Port of Singapore Authority, si prepara a chiudere il 2026 con una movimentazione complessiva prevista, sulle banchine che gestisce negli scali Genova...",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "Kempower powers 68 fast chargers across new Quebec network",
+  "link": "https://www.electrive.com/2026/12/03/kempower-powers-68-fast-chargers-across-new-quebec-network/",
+  "data": "2026-12-03T16:30:00+00:00",
+  "sommario": "Finnish charging technology supplier Kempower has equipped 15 public fast-charging sites across Quebec, Canada, as part of a new network developed by fuel retailer Pétroles Cadeko. A 16th location is due to follow shortly - bringing the Recharge Sprint network to 68 fast chargers with a combined installed capacity of 6.3 MW.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
+  "link": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
+  "data": "2026-12-03T16:34:39+00:00",
+  "sommario": "GM is adding to its roster of grid services through an EV charging program managed by the US startup WeaveGrid, aimed at avoiding excess stress when grids are saturated with EVs. The post What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once? appeared first on CleanTechnica .",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Statkraft e La Piadineria siglano un PPA quinquennale per la fornitura di energia solare",
+  "link": "https://www.rinnovabili.it/mercato/le-aziende-informano/statkraft-la-piadineria-ppa-quinquennale-fornitura-di-energia-solare/",
+  "data": "2026-12-03T17:30:26+00:00",
+  "sommario": "Un accordo che dimostra come i PPA possano rispondere alle esigenze di aziende con consumi distribuiti sul territorio. L'articolo Statkraft e La Piadineria siglano un PPA quinquennale per la fornitura di energia solare proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+  "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+  "data": "2026-12-04T01:34:19+00:00",
+  "sommario": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 6
+ },
+ {
+  "titolo": "Meccanica, Aero Service inaugura un nuovo impianto a Mesagne (Brindisi)",
+  "link": "https://www.ilsole24ore.com/art/meccanica-aero-service-inaugura-nuovo-impianto-mesagne-brindisi-AJKd1QbC",
+  "data": "2026-12-04T04:32:01+00:00",
+  "sommario": "La società ha investito 32 milioni: si occuperà di riparazioni di componenti per turbine aeronautiche e di uso industriale",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 6
+ },
+ {
+  "titolo": "These AI tools could help get clean power onto the grid faster",
+  "link": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+  "data": "2026-12-02T03:30:00-05:00",
+  "sommario": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace. In the past few months, a major grid operator and a large utility have shared promising results from their experiments using AI to expedite key parts of the …",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "GWM returns to sales growth in November as NEV and overseas sales hit new records",
+  "link": "https://cnevpost.com/2026/12/02/gwm-sales-nov-2026/",
+  "data": "2026-12-02T06:58:44+00:00",
+  "sommario": "GWM sold 136,084 vehicles in November, up 2.15% year on year, ending a 3-month streak of declines. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Concreting completed for Paks II unit's foundation",
+  "link": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
+  "data": "2026-12-02T09:16:40+00:00",
+  "sommario": "The concreting of the foundation slab for the first new unit at the Paks II nuclear power plant in Hungary has been completed. It comes as the Hungarian government continues to review the project.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
+  "link": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
+  "data": "2026-12-02T10:05:31-05:00",
+  "sommario": "The initiative will tap the province’s growing distributed energy portfolio alongside a separate, related effort to plan for long-range grid flexibility investments.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Leapmotor B03 launches in Europe from €23,400",
+  "link": "https://www.electrive.com/2026/12/02/leapmotor-b03-launches-in-europe-from-e23400/",
+  "data": "2026-12-02T10:30:00+00:00",
+  "sommario": "Stellantis has announced that customers in Europe can now order the Leapmotor B03. The compact electric car is offered in two variants with different battery sizes, power outputs, and equipment levels.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "KHNP aims to cut SMR construction time with composite structure",
+  "link": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+  "data": "2026-12-02T11:15:27+00:00",
+  "sommario": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Xpeng reveals UK prices for the G9L and L03",
+  "link": "https://www.electrive.com/2026/12/02/xpeng-reveals-uk-prices-for-the-g9l-and-l03/",
+  "data": "2026-12-02T12:35:14+00:00",
+  "sommario": "Xpeng has announced that UK prices for the L03 and G9L start at £32,990 and £64,990 respectively. The first deliveries are due in January 2027 for the L03, and the following month for the G9L. The luxury Chinese EV brand is working to establish a sustainable presence with dealerships throughout the UK.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "In rare reversal, Idaho county overturns ban on clean energy",
+  "link": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+  "data": "2026-12-02T17:00:00-05:00",
+  "sommario": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The Tuesday vote came after a fierce debate over the county’s future that has…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
+  "link": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
+  "data": "2026-12-02T20:30:17+00:00",
+  "sommario": "Honda's EV is designed for India and can cost as little as $12,000 if you opt for a battery-as-a-service rental program.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Moto e scooter elettrici, mercato di novembre da record: +157%",
+  "link": "https://www.vaielettrico.it/moto-e-scooter-elettrici-mercato-di-novembre-da-record-157/",
+  "data": "2026-12-02T21:25:30+00:00",
+  "sommario": "Prosegue la ripresa del mercato italiano delle due ruote elettriche anche dopo l’esaurimento degli incentivi statali. Nei primi… L'articolo Moto e scooter elettrici, mercato di novembre da record: +157% proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "The VEEF Loophole: A Fake Clean Car",
+  "link": "https://cleantechnica.com/2026/12/02/the-veef-loophole-a-fake-clean-car/",
+  "data": "2026-12-03T01:32:22+00:00",
+  "sommario": "How the EU intends to deceive consumers by labelling combustion cars running on biofuels as ‘zero-emission’. The EU car CO₂ targets are delivering record electric car sales and a wave of affordable models. However, current political compromises on the car CO₂ negotiations propose to create a new combustion vehicle category running exclusively ... [continued] The post The VEEF Loophole: A Fake Clea",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Gestione servizio energia degli impianti del comune di Padova",
+  "link": "https://www.qualenergia.it/pro/documenti/gestione-servizio-energia-degli-impianti-del-comune-di-padova/",
+  "data": "2026-12-03T06:00:40+00:00",
+  "sommario": "Presentazione di proposte di partenariato pubblico-privato per la gestione del servizio energia degli immobili e degli impianti del comune di Padova, compresa la progettazione e realizzazione di interventi di efficientamento energetico, decarbonizzazione e utilizzo di energia rinnovabile. Importo: n.d. Scadenza: 12/2/2027 Bando (zip) Bandi del giorno Archivio Bandi Per gare di appalto in altri […]",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "BYD Chairman met Hungarian Prime Minister as the EU plant will commence production shortly",
+  "link": "https://carnewschina.com/2026/12/03/byd-chairman-met-hungarian-prime-minister-as-the-eu-plant-will-commence-production-shortly/",
+  "data": "2026-12-03T06:49:50+00:00",
+  "sommario": "BYD Chairman Wang Chuanfu met with Hungarian Prime Minister Péter Magyar as the brand’s local plant has an annual capacity of 300,000 units. The post BYD Chairman met Hungarian Prime Minister as the EU plant will commence production shortly appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Bandi e appalti del giorno (4)",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/bandi-e-appalti-del-giorno/",
+  "data": "2026-12-03T07:30:17+00:00",
+  "sommario": "Per gli abbonati a QualEnergia.it PRO ogni giorno bandi e finanziamenti locali, regionali, nazionali ed europei e gare d’appalto per la fornitura di beni e servizi su energia, rinnovabili, edilizia, efficienza energetica, mobilità sostenibile. I bandi pubblicati oggi, 3 dicembre 2026, su QualEnergia.it PRO: Agevolazioni alle imprese artigiane piemontesi anche per mezzi elettrici (scadenza: n.d.) [",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Xpeng begins construction on $149 million phase 2 tech park, targeting 2030 completion",
+  "link": "https://cnevpost.com/2026/12/03/xpeng-begins-construction-phase-2-tech-park/",
+  "data": "2026-12-03T08:44:40+00:00",
+  "sommario": "Phase 2 of Xpeng's tech park broke ground on December 1 in Guangzhou's Tianhe district and is planned to house an R&D team of 3,000. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Fotovoltaico, gli impianti industriali in autoconsumo non devono pagare l’Imu",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/fotovoltaico-impianti-industriali-autoconsumo-non-devono-pagare-imu/",
+  "data": "2026-12-03T08:45:10+00:00",
+  "sommario": "Per un’impresa manifatturiera l’impianto fotovoltaico sulla copertura dello stabilimento è uno strumento per contenere il costo dell’energia; per alcuni Comuni è un immobile a sé, mai dichiarato in catasto, sul quale recuperare l’Imu delle annualità ancora accertabili. Fra le due letture la Corte di giustizia tributaria di primo grado di Bergamo ha scelto la prima, […] The post Fotovoltaico, gli i",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+  "link": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+  "data": "2026-12-03T09:01:21+00:00",
+  "sommario": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Trattori, droni e robot per salvare un’agricoltura in mano agli over 55",
+  "link": "https://www.vaielettrico.it/trattori-droni-e-robot-per-salvare-unagricoltura-in-mano-agli-over-55/",
+  "data": "2026-12-03T09:30:11+00:00",
+  "sommario": "L’agricoltura italiana è sempre più nelle mani degli anziani e, più che dagli impianti eolici o fotovoltaici, rischia… L'articolo Trattori, droni e robot per salvare un’agricoltura in mano agli over 55 proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
+  "link": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+  "data": "2026-12-03T09:40:28+00:00",
+  "sommario": "It’s the company’s first new factory in South Korea in three decades, and the first Genesis GV90 SUVs have already rolled off the line.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+  "link": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+  "data": "2026-12-03T10:29:19-05:00",
+  "sommario": "CEO Scott Strazik said so far, only about 10% of the costs of the company’s 1.2-GW SMR project near Toronto, Canada, are from factory production. If manufacturers can get that to 50%, “You're going to create an industry.”",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Chi resta fuori dalla transizione energetica?",
+  "link": "https://www.qualenergia.it/articoli/chi-resta-fuori-dalla-transizione-energetica/",
+  "data": "2026-12-03T10:45:06+00:00",
+  "sommario": "Una ricerca RSE finanziata dalla Ricerca di Sistema su 2.000 consumatori italiani mostra che la transizione energetica passa dalle case, ma non da tutte allo stesso modo. La disponibilità a farne parte è ampia: il 64,6% degli intervistati vorrebbe produrre energia rinnovabile, il 36,3% parteciperebbe a una comunità energetica e il 72% già programma l’uso […] The post Chi resta fuori dalla transizi",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Fotovoltaico a terra con le strutture di montaggio di Sun-Age",
+  "link": "https://www.qualenergia.it/articoli/fotovoltaico-terra-strutture-montaggio-sun-age/",
+  "data": "2026-12-03T11:00:41+00:00",
+  "sommario": "Per gli impianti fotovoltaici a terra Sun-Age propone quattro tipi di strutture: il bipalo con profili infissi che semplifica il montaggio e contiene i costi; la gabbia zavorrata che consente di installare i moduli dove l’infissione non è possibile; i tracker monoassiali, che seguono il sole da est a ovest per aumentare la produzione e […] The post Fotovoltaico a terra con le strutture di montaggi",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Costa Rica study proposes roadmap for energy communities",
+  "link": "https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities/",
+  "data": "2026-12-03T11:30:00+00:00",
+  "sommario": "A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective self-consumption, shared storage and electricity flexibility services. The post Costa Rica study proposes roadmap for energy communities appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Average selling price of Nio cars exceeds Mercedes, BMW, and Audi in China",
+  "link": "https://carnewschina.com/2026/12/03/average-selling-price-of-nio-cars-exceeds-mercedes-bmw-and-audi-in-china/",
+  "data": "2026-12-03T13:19:25+00:00",
+  "sommario": "The average selling price of Nio cars in China exceeded that of Mercedes-Benz, BMW, and Audi in Q3 2026, thanks to large volume sellers. The post Average selling price of Nio cars exceeds Mercedes, BMW, and Audi in China appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Ontario agreements support European SMR roll-outs",
+  "link": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+  "data": "2026-12-03T14:19:42+00:00",
+  "sommario": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at three sites in the UK, as well as supporting construction of up to 24 SMRs in Poland.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "CATL and SAIC-GM-Wuling form battery swap partnership",
+  "link": "https://www.electrive.com/2026/12/03/catl-and-saic-gm-wuling-form-battery-swap-partnership/",
+  "data": "2026-12-03T14:30:00+00:00",
+  "sommario": "Chinese battery manufacturer CATL and the automotive joint venture SAIC-GM-Wuling have formed a strategic partnership for battery swapping. Together, the companies aim to establish a battery swap ecosystem for one million EVs.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "UK endorses X-energy/Centrica 12-unit HTGR project",
+  "link": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+  "data": "2026-12-03T14:44:06+00:00",
+  "sommario": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced Nuclear Pipeline scheme.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "Helexia spiega strategia fotovoltaica per carport e statistiche dei primi due impianti",
+  "link": "https://www.pv-magazine.it/2026/12/03/helexia-spiega-strategia-fotovoltaica-per-carport-e-statistiche-dei-primi-due-impianti/",
+  "data": "2026-12-03T14:47:46+00:00",
+  "sommario": "\"Attualmente stiamo valutando diverse opportunità di intervento in questo settore, con l'obiettivo di sviluppare nuovi progetti a supporto della transizione energetica degli immobili commerciali\", ha detto Helexia a pv magazine Italia .",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 5
+ },
+ {
+  "titolo": "Miles scales back use of EVs in Hamburg carsharing fleet",
+  "link": "https://www.electrive.com/2026/12/03/miles-scales-back-use-of-evs-in-hamburg-carsharing-fleet/",
+  "data": "2026-12-03T15:00:00+00:00",
+  "sommario": "Berlin-based carsharing provider Miles Mobility is largely withdrawing its EVs from Hamburg's roads and reverting to internal combustion engine cars for the time being. The company cites economic challenges in market and procurement conditions, as well as weaker demand for electric cars in daily use.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "New permitting reform law could boost geothermal power plants",
+  "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+  "data": "2026-12-03T17:00:00-05:00",
+  "sommario": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. One of those…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "How America’s solar industry is reacting as big new tariffs set in",
+  "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+  "data": "2026-12-03T17:00:00-05:00",
+  "sommario": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S. has raised the price of solar imports going back to the…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 5
+ },
+ {
+  "titolo": "FerX, a marzo la seconda procedura",
+  "link": "https://www.pv-magazine.it/2026/12/02/ferx-a-marzo-la-seconda-procedura/",
+  "data": "2026-12-02T11:59:55+00:00",
+  "sommario": "Le manifestazioni di interesse potranno essere inoltrate fine gennaio e inizio marzo.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "BYD Fang Cheng Bao brings Shark pickup home to China over 2 years after overseas roll-out",
+  "link": "https://cnevpost.com/2026/12/02/byd-fang-cheng-bao-brings-shark-pickup-home-to-china/",
+  "data": "2026-12-02T12:53:28+00:00",
+  "sommario": "The Shark pickup starts at 216,800 yuan ($32,320) in China and comes with 6 factory customization packages. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Op-Ed: Chery’s Milbrook Endeavor Is a Step in the Right Direction",
+  "link": "https://cleantechnica.com/2026/12/02/op-ed-cherys-milbrook-endeavor-is-a-step-in-the-right-direction/",
+  "data": "2026-12-02T13:10:17+00:00",
+  "sommario": "Chery isn’t going to Britain armed with its ICE line-up. The plan is electric. “The plan is electric,” a source at Chery International told me, referring to Britain and Australia, two markets where the Chinese automaker’s early attempts were undermined by quality problems. Chery wants a different reception this time, ... [continued] The post Op-Ed: Chery’s Milbrook Endeavor Is a Step in the Right ",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
+  "link": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/",
+  "data": "2026-12-02T13:19:00+00:00",
+  "sommario": "Tesla China's cumulative wholesale sales totaled 896,618 units in the first 11 months of the year, up 18.83% year-on-year and already surpassing the full-year 2025 total. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Rassegna delle principali novità giurisprudenziali del mese di novembre",
+  "link": "https://www.pv-magazine.it/2026/12/02/rassegna-delle-principali-novita-giurisprudenziali-del-mese-di-novembre/",
+  "data": "2026-12-02T15:51:00+00:00",
+  "sommario": "In questo articolo per pv magazine Italia , l'avvocato Giovanni Giustiniani, passa in rassegna quelle che percepisce come le principali pronunce giurisprudenziali del mese di novembre.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Over 20,000 new EVs: Norway records its strongest November sales to date",
+  "link": "https://www.electrive.com/2026/12/02/over-20000-new-evs-norway-records-its-strongest-november-sales-to-date/",
+  "data": "2026-12-02T16:30:00+00:00",
+  "sommario": "In November, 20,196 electric cars were newly registered in Norway. This accounts for 97.7 per cent of all new passenger car registrations for the month. And these were exceptionally high in November. From January to November, electric car registrations in Norway now total 148,557 units, which corresponds to a clean 98 per cent electric share.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Hydrogen equipment supplier Resato insolvent: ITM Power acquires technology",
+  "link": "https://www.electrive.com/2026/12/02/hydrogen-equipment-supplier-resato-insolvent-itm-power-acquires-technology/",
+  "data": "2026-12-02T17:00:00+00:00",
+  "sommario": "Hydrogen equipment supplier Resato Hydrogen Technology is insolvent; ITM Power is acquiring only parts of the business for around three million euros. Tank station operators and fleets face more expensive repairs, tighter supply chains, and potentially closed stations.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm",
+  "link": "https://cleantechnica.com/2026/12/02/bev-sales-eu-beat-petrol-hybrids-us-lags/",
+  "data": "2026-12-02T17:00:32+00:00",
+  "sommario": "While hybrid EVs continue to dominate the EU auto market, interest in BEVs is climbing sharply while gas-powered cars continue to lose their share of new vehicle registrations. The post BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm appeared first on CleanTechnica .",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
+  "link": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
+  "data": "2026-12-02T19:00:00+00:00",
+  "sommario": "We’ve got Anker leading our GDs today, with its SOLIX Cyber Week Sale on the E10 Whole-Home Backup System units starting from an exclusive $3,799 , which is the next-best price behind Black Friday. There’s also the kid-ready Hiboy DK1 Electric Dirt Bike at a $300 low , the compact Greenworks 1,900 PSI Electric Pressure Washer Gen2 at a $100 low , Baseus’ sun-tracking S2 4K Wireless Outdoor Solar S",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
+  "link": "https://insideevs.com/news/817581/tesla-robotaxi-10-million-miles/",
+  "data": "2026-12-03T00:03:37+00:00",
+  "sommario": "Its service area has now expanded in Austin plus the Cybercab soon arrives in Miami.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Fornitura di energia elettrica per Consorzio Bonifica Centro Bacino a Chieti",
+  "link": "https://www.qualenergia.it/pro/documenti/fornitura-di-energia-elettrica-per-consorzio-bonifica-centro-bacino-a-chieti/",
+  "data": "2026-12-03T06:00:35+00:00",
+  "sommario": "Gara per la fornitura di energia elettrica a servizio delle utenze del Consorzio di Bonifica Centro per un periodo di 36 mesi a Chieti. Ente appaltante: Consorzio di Bonifica Centro Bacino. Importo: 10.007.385 € Scadenza: 20/12/2026 Bando (zip) Bandi del giorno Archivio Bandi Per gare di appalto in altri settori: Infoplus The post Fornitura di energia elettrica per Consorzio Bonifica Centro Bacino",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin",
+  "link": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/",
+  "data": "2026-12-03T07:20:03+00:00",
+  "sommario": "Xpeng CEO expects profits from the company's humanoid robot business to surpass its automotive business within the next 3 to 5 years. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Gli “Heat Pump Cube” offrono una soluzione plug-and-play per la riqualificazione degli impianti di riscaldamento residenziali",
+  "link": "https://www.pv-magazine.it/2026/12/03/heat-pump-cubes-offer-plug-and-play-solution-for-residential-heating-retrofits/",
+  "data": "2026-12-03T07:33:00+00:00",
+  "sommario": "La società immobiliare tedesca Vonovia sta installando \"Heat Pump Cube\" prefabbricati, che consentono di sostituire un impianto di riscaldamento in un solo giorno. L'azienda punta a installare più di 1.000 unità in Germania entro il 2030, per fornire calore a oltre 20.000 appartamenti.",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+  "link": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free/",
+  "data": "2026-12-03T08:38:57+00:00",
+  "sommario": "The first version of Ford’s answer to Tesla’s FSD debuted on the Mustang Mach-E electric crossover in 2021.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+  "link": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+  "data": "2026-12-03T08:50:29-05:00",
+  "sommario": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "FerX, online i bandi e gli esiti delle manifestazioni d’interesse",
+  "link": "https://www.pv-magazine.it/2026/12/03/ferx-online-i-bandi-e-gli-esiti-delle-manifestazioni-dinteresse/",
+  "data": "2026-12-03T08:57:26+00:00",
+  "sommario": "Il GSE ha reso pubblici gli avvisi che fissano la finestra per l'invio delle richieste di partecipazione alla prima procedura del FerX definitivo dal 7 al 17 dicembre. Nel portale visualizzabili anche gli esiti delle manifestazioni d'interesse",
+  "fonte": "pv magazine Italia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Chinese government paper compared domestic EV makers with “smart rice cookers”",
+  "link": "https://carnewschina.com/2026/12/03/chinese-government-paper-compared-domestic-ev-makers-with-smart-rice-cookers/",
+  "data": "2026-12-03T10:11:54+00:00",
+  "sommario": "Chinese government paper says domestic EV makers are already using \"smart rice cookers\", while the traditional manufacturing processes is “slowly simmering over a wood fire” The post Chinese government paper compared domestic EV makers with “smart rice cookers” appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Auto cinesi vietate in America: la manovra protezionistica del Congresso Usa",
+  "link": "https://www.rinnovabili.it/mercato/politiche-e-normativa/import-auto-cinesi-gli-usa-lo-vogliono-vietare/",
+  "data": "2026-12-03T11:25:10+00:00",
+  "sommario": "Il Congresso americano si appresta a vietare una legge che vieta l'importazione di auto cinesi per almeno 15 anni L'articolo Auto cinesi vietate in America: la manovra protezionistica del Congresso Usa proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "BMW And Mini Bring Native Apple Music Integration To 2 Million Vehicles",
+  "link": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+  "data": "2026-12-03T11:54:16+00:00",
+  "sommario": "Owners of vehicles running the latest versions of the BMW and Mini operating systems can download the native app from the store.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+  "link": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+  "data": "2026-12-03T12:38:57+00:00",
+  "sommario": "Proposed five-year agreement thought to be worth tens of billions of dollars",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+  "link": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
+  "data": "2026-12-03T12:54:16+00:00",
+  "sommario": "Sachin Gupta to pick up the pieces following $20 billion ‘licensing’ deal",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one",
+  "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+  "data": "2026-12-03T13:00:00+00:00",
+  "sommario": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+  "fonte": "TechCrunch Climate",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
+  "link": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
+  "data": "2026-12-03T13:37:24+00:00",
+  "sommario": "Under proposed EU subsidy rules, where a car’s parts come from could matter as much as where workers put it together.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Ets, cosa prevede il compromesso raggiunto al Parlamento europeo",
+  "link": "https://www.qualenergia.it/pro/articoli-pro/ets-cosa-prevede-compromesso-raggiunto-parlamento-europeo/",
+  "data": "2026-12-03T14:00:08+00:00",
+  "sommario": "Accordo informale al Parlamento europeo sulla revisione dell’Ets (Emissions Trading System), il sistema comunitario di scambio delle quote di emissione di CO₂. L’intesa, raggiunta nella notte tra l’1 e il 2 dicembre, coinvolge cinque gruppi politici: Partito popolare europeo (Ppe), Socialisti e democratici (S&D), Renew Europe, Verdi/Ale e Sinistra europea, che insieme rappresentano la maggioranza ",
+  "fonte": "QualEnergia",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "BYD tests SAE Level 3 on public roads in China",
+  "link": "https://www.electrive.com/2026/12/03/byd-tests-sae-level-3-on-public-roads-in-china/",
+  "data": "2026-12-03T15:30:00+00:00",
+  "sommario": "BYD has received approval for public test drives of SAE Level 3 technology in China. The highly automated driving in the tests reaches speeds of up to 120 km/h, and several vehicles are already in use on real roads. The company is using a fleet of Denza SUVs for this purpose.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+  "link": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+  "data": "2026-12-03T16:00:34+00:00",
+  "sommario": "But Dutch equipment maker is yet to factor Musk’s $40bn proposed order into its internal forecasts",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "La garanzia non copre il cavo di ricarica?",
+  "link": "https://www.vaielettrico.it/la-garanzia-non-copre-il-cavo-di-ricarica-domestica/",
+  "data": "2026-12-03T16:24:25+00:00",
+  "sommario": "La garanzia non copre il cavo di ricarica domestica? Un lettore ci scrive: deve sostituire quello della sua… L'articolo La garanzia non copre il cavo di ricarica? proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlantica. Cos’è successo",
+  "link": "https://www.rinnovabili.it/clima-e-ambiente/collasso-dell-amoc-corrente-atlantica/",
+  "data": "2026-12-03T16:49:28+00:00",
+  "sommario": "Il collasso dell'AMOC comporta effetti severi anche nel \"Nord globale\". L'articolo Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlantica. Cos’è successo proviene da Rinnovabili .",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 4
+ },
+ {
+  "titolo": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+  "link": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
+  "data": "2026-12-03T17:51:27+00:00",
+  "sommario": "Ford wants to make hands-free driving something more drivers can actually afford, and it’s starting with its $30,000 electric pickup. The upcoming Fathom will offer its most advanced hands-free highway driving system yet, bringing its new tech to a more affordable price point. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
+  "link": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
+  "data": "2026-12-03T19:00:00+00:00",
+  "sommario": "EcoFlow is leading the Green Deals pack today, with its Cyber Week Power Station Sale front and center, complete with FREE gifts and bonus extra savings on purchases. Among the lineup, you can find the new TITAN 5000 Whole-Home Power Station down at a $3,039 low , and plenty more options starting from $229. There’s also new low prices on Anker’s eufyCam S4 4K Triple-Lens Bullet PTZ Solar 4-Cam Kit",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Puerto Rican utility aims to address outages with new grid project",
+  "link": "https://www.renewableenergyworld.com/power-grid/grid-modernization/puerto-rican-utility-aims-to-address-outages-with-new-grid-project/",
+  "data": "2026-12-03T19:35:22+00:00",
+  "sommario": "LUMA's project in Arroyo and Patillas, Puerto Rico, aims to reduce outage minutes by 30% for 15,000 customers through automated technology.",
+  "fonte": "Renewable Energy World",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+  "link": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
+  "data": "2026-12-03T21:59:06+00:00",
+  "sommario": "Elon Musk said “yes” at Tesla’s 2026 annual shareholder meeting today when asked if HW3 owners who bought “Full Self-Driving” would get to transfer it to a newer car with a discount. The crowd at Giga Texas cheered. It’s the closest thing to a plan Tesla has given roughly 4 million HW3 owners since admitting in April that their cars will never drive themselves. And it’s not a good one. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
+  "link": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
+  "data": "2026-12-03T23:29:10+00:00",
+  "sommario": "Some Texas homeowners could get whole-home battery backup and earn $2,100 in electricity bill credits over five years under a new virtual power plant (VPP) pilot from Enphase Energy and Vistra. The program also gives homeowners who choose a prepaid lease an option to own the battery outright after five years. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Behind-the-Meter Energy Storage INSIDE Residential Multifamily Buildings — A Year of Success",
+  "link": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
+  "data": "2026-12-04T01:19:39+00:00",
+  "sommario": "In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of manufacturing in the United States, energy storage inside residential buildings, and fire safety concerns and how they were addressed. It’s ... [continued] The post Behind-the-Meter Energy Storage INSIDE R",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
+  "link": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/",
+  "data": "2026-12-04T02:35:52+00:00",
+  "sommario": "Musk said at Tesla's 2026 annual shareholder meeting that he hopes to secure China and EU-wide approval for FSD this month, without giving further details. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Lexus buyers left in limbo as major China dealers exit and discounts hit 15,000 USD",
+  "link": "https://carnewschina.com/2026/12/04/lexus-buyers-left-in-limbo-as-major-china-dealers-exit-and-discounts-hit-15000-usd/",
+  "data": "2026-12-04T03:19:39+00:00",
+  "sommario": "Lexus's electric ES enters China against 800V rivals as the brand prepares to begin local EV production in Shanghai in 2027. The post Lexus buyers left in limbo as major China dealers exit and discounts hit 15,000 USD appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "Wuling Binguo S electric hatch goes global as Chevrolet Joy EV",
+  "link": "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev/",
+  "data": "2026-12-04T05:25:22+00:00",
+  "sommario": "The Wuling Binguo S from the SAIC-GM-Wuling (SGMW) joint venture was announced for overseas markets as the Chevrolet Joy EV. The post Wuling Binguo S electric hatch goes global as Chevrolet Joy EV appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 4
+ },
+ {
+  "titolo": "BYD sells half a million NEVs in a single month for the first time this year",
+  "link": "https://www.electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year/",
+  "data": "2026-12-02T09:53:48+00:00",
+  "sommario": "BYD sold half a million electric vehicles and plug-in hybrids in November alone this year. This is not the first time the electric vehicle giant has reached this milestone. In the fourth quarter of 2024, the Chinese manufacturer already exceeded the 500,000 mark on a monthly basis three times.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
+  "link": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/",
+  "data": "2026-12-02T11:56:52+00:00",
+  "sommario": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has cleared another major hurdle and will become law with a presidential signature.",
+  "fonte": "Energy-Storage.news",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Jolt Energy appoints former Ionity managing director Marcus Groll",
+  "link": "https://www.electrive.com/2026/12/02/jolt-energy-appoints-former-ionity-managing-director-marcus-groll/",
+  "data": "2026-12-02T15:00:00+00:00",
+  "sommario": "German fast-charging provider Jolt Energy is expanding its executive team with Marcus Groll as Chief Operating Officer (COO). The former Ionity managing director will take responsibility for operations and the accelerated expansion of the urban fast-charging network.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Paua opens 652 Stagecoach charging connectors to commercial fleets",
+  "link": "https://www.electrive.com/2026/12/02/paua-opens-652-stagecoach-charging-connectors-to-commercial-fleets/",
+  "data": "2026-12-02T16:27:01+00:00",
+  "sommario": "The UK charging platform has added 13 Stagecoach Chargd bus depots to its Paua Share network. The locations offer charging access for electric vans, trucks and other commercial vehicles from Dover to Aberdeen.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Ford chiude la fabbrica tedesca, coi modelli elettrici",
+  "link": "https://www.vaielettrico.it/ford-chiude-la-fabbrica-tedesca-coi-modelli-elettrici/",
+  "data": "2026-12-02T16:55:22+00:00",
+  "sommario": "Ford chiude la fabbrica tedesca di Colonia: lo stop nel 2028, mettendo fine a quasi un secolo di… L'articolo Ford chiude la fabbrica tedesca, coi modelli elettrici proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Elettriche usate importate: occhio ai chilometri manomessi",
+  "link": "https://www.vaielettrico.it/elettriche-usate-importate-occhio-ai-chilometri-manomessi/",
+  "data": "2026-12-02T17:11:31+00:00",
+  "sommario": "Secondo dati carVertical, le auto elettriche importate in Italia presentano anomalie al contachilometri tre volte più di quelle… L'articolo Elettriche usate importate: occhio ai chilometri manomessi proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "CER, la sfida del dopo 2027: nuovi modelli, servizi e opportunità per i territori al centro della sesta conferenza nazionale IFEC",
+  "link": "https://www.rinnovabili.it/mercato/le-aziende-informano/cer-la-sfida-del-dopo-2027-nuovi-modelli-servizi-e-opportunita-per-i-territori-al-centro-della-sesta-conferenza-nazionale-ifec/",
+  "data": "2026-12-02T17:29:59+00:00",
+  "sommario": "Il GSE ha ospitato l’incontro annuale IFEC – Italian Forum of Energy Communities: istituzioni, imprese, ricerca e territori a confronto. Tra i temi: finanza e incentivi, governance e aggregazione delle CER, flessibilità e nuovi servizi energetici, cooperazione transfrontaliera e sicurezza energetica. Riconoscimenti IFEC 2026: premiate sette realtà per le soluzioni innovative, l’impatto sociale e t",
+  "fonte": "Rinnovabili.it",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "BYD's EV plant in Hungary set to begin operations in 2027 with 300,000-unit capacity target",
+  "link": "https://cnevpost.com/2026/12/03/byd-ev-plant-hungary-begin-operations-2027/",
+  "data": "2026-12-03T02:27:03+00:00",
+  "sommario": "Hungarian Prime Minister Peter Magyar announced the timeline after meeting with BYD chairman Wang Chuanfu. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Forget Antalya: London Is Where The EU Really Has To Stand Its Ground",
+  "link": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/",
+  "data": "2026-12-03T02:42:38+00:00",
+  "sommario": "William Todts explains why sometimes leadership means stepping away from a bad deal COPs are important. We need ambitious global goals. But the looks on the faces of exhausted EU delegates at the end of gruelling negotiations in Turkey said it all. Instead of making meaningful progress, the EU found ... [continued] The post Forget Antalya: London Is Where The EU Really Has To Stand Its Ground appe",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Misconceptions About Freight Transport Growth",
+  "link": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
+  "data": "2026-12-03T02:59:26+00:00",
+  "sommario": "Arie Bleijenberg breaks down one of the biggest misconceptions in thinking about transport. Cheaper transport is the main cause of the growth in freight transport. Low transport prices make it possible that supply chains cover large geographical areas, which in many cases span the entire globe. Take as an example ... [continued] The post Misconceptions About Freight Transport Growth appeared first",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Diesel No Longer Part of Trucking Future, Say Investors",
+  "link": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+  "data": "2026-12-03T03:18:23+00:00",
+  "sommario": "Investors call on the EU to maintain current truck CO2 reduction targets to ensure the competitivenes of Europe’s trucking industry under increasing global competition. Investors managing a collective €1 trillion in assets are urging the European Commission to protect its existing heavy-duty CO2 reduction targets to secure the future of ... [continued] The post Diesel No Longer Part of Trucking Fu",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Essilux, in fabbrica settimana di lavoro corta per 8mila operai, a parità di stipendio",
+  "link": "https://www.ilsole24ore.com/art/essilux-fabbrica-settimana-lavoro-corta-8mila-operai-parita-stipendio-AJiP5zYC",
+  "data": "2026-12-03T08:03:00+00:00",
+  "sommario": "Accordo sul nuovo contratto integrativo aziendale che porterà anche alla stabilizzazione di 600 lavoratori e alla corresponsione del premio in tranche trimestrali anticipate per fare fronte al potere di acquisto",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "L’Artigiano in Fiera torna con 2.700 espositori. Focus sulle nuove generazioni",
+  "link": "https://www.ilsole24ore.com/art/l-artigiano-fiera-torna-2700-espositori-focus-nuove-generazioni-AJlsUnZC",
+  "data": "2026-12-03T08:04:13+00:00",
+  "sommario": "Dal 5 al 13 dicembre la 31esima edizione. Debuttano gli «AF Stand Awards»",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "GAC XT80 brings 570 hp hybrid power overseas, but trails Denza B5 and Tank 300 on towing",
+  "link": "https://carnewschina.com/2026/12/03/gac-xt80-brings-570-hp-hybrid-power-overseas-but-trails-denza-b5-and-tank-300-on-towing/",
+  "data": "2026-12-03T08:25:20+00:00",
+  "sommario": "GAC XT80 offers 570 hp, but its 1,600 kg Chinese trailer limit trails key rivals. The post GAC XT80 brings 570 hp hybrid power overseas, but trails Denza B5 and Tank 300 on towing appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Xpeng’s “Optimus” Iron humanoid heads for mass production in January 2027",
+  "link": "https://carnewschina.com/2026/12/03/xpengs-iron-robot-heads-for-mass-production-in-january-2027/",
+  "data": "2026-12-03T09:55:56+00:00",
+  "sommario": "Xpeng bets on humanoids: Iron to cost over 44,700 USD with 50% margins. The post Xpeng’s “Optimus” Iron humanoid heads for mass production in January 2027 appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Un’elettrica poco costosa: quale mi consigliate?",
+  "link": "https://www.vaielettrico.it/unelettrica-poco-costosa-quale-mi-consigliate/",
+  "data": "2026-12-03T10:10:56+00:00",
+  "sommario": "Un’elettrica poco costosa per il figlio 19enne che ha appena preso la patente: Marcello, un lettore, chiede consiglio… L'articolo Un’elettrica poco costosa: quale mi consigliate? proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "This geothermal startup is betting lasers can slash drilling costs 95%",
+  "link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+  "data": "2026-12-03T11:00:00+00:00",
+  "sommario": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+  "fonte": "TechCrunch Climate",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "MAN Germany chief: Strong service network key to competing with Chinese truck makers",
+  "link": "https://www.electrive.com/2026/12/03/man-germany-chief-strong-service-network-key-to-competing-with-chinese-truck-makers/",
+  "data": "2026-12-03T11:01:09+00:00",
+  "sommario": "MAN recently unveiled a new generation of electric trucks and announced multi-million-euro investments to further develop its European service network. We caught up with Dennis Affeld, CEO of MAN in Germany, to discuss why investing is crucial right now despite the still relatively low sales figures for electric vehicles.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Comau apre un nuovo polo di ingegneria e produzione in Thailandia",
+  "link": "https://www.ilsole24ore.com/art/comau-apre-nuovo-polo-ingegneria-e-produzione-thailandia-AJ4z5yZC",
+  "data": "2026-12-03T11:02:02+00:00",
+  "sommario": "Il Gruppo controllato dal fondo americano One Equity Partners investe nell’area del Sud Est asiatico, al servizio di una domanda crescente di automazione, dall’automotive alla logistica",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "This utility will pay GM EV drivers to let it schedule their charging",
+  "link": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+  "data": "2026-12-03T12:00:00+00:00",
+  "sommario": "If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could earn up to $120 a year in bill credits by letting the utility schedule when your EV charges at home. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Milence brings new truck charging hubs online in France",
+  "link": "https://www.electrive.com/2026/12/03/milence-brings-new-truck-charging-hubs-online-in-france/",
+  "data": "2026-12-03T12:00:00+00:00",
+  "sommario": "Milence is expanding its French charging network with a new hub in Sorigny, south of Tours. Four CCS chargers with up to 400 kW are now available there. Later this year, another charging park in Roye will go live - marking the first French Milence site with MCS technology.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Floating solar could generate 6% more power in Central and South America",
+  "link": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
+  "data": "2026-12-03T12:15:00+00:00",
+  "sommario": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in the Honduran case. The post Floating solar could generate 6% more power in Central and South America appeared first on pv magazine Global .",
+  "fonte": "pv magazine",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
+  "link": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/",
+  "data": "2026-12-03T12:40:43+00:00",
+  "sommario": "Set to serve as a live test platform and customer reference site",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Cloud switching fees to be prohibited in the EU from January 2027",
+  "link": "https://www.datacenterdynamics.com/en/news/cloud-switching-fees-to-be-prohibited-in-the-eu-from-january-2027/",
+  "data": "2026-12-03T12:52:00+00:00",
+  "sommario": "Normal leaving costs will still apply",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "What the permitting reform bill could do for renewable energy",
+  "link": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
+  "data": "2026-12-03T12:58:59-05:00",
+  "sommario": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Hyundai completes new EV plant in Ulsan",
+  "link": "https://www.electrive.com/2026/12/03/hyundai-completes-new-ev-plant-in-ulsan/",
+  "data": "2026-12-03T13:30:00+00:00",
+  "sommario": "The South Koreans have officially inaugurated a new electric car plant in Ulsan. Hyundai's production facility is designed for an annual capacity of up to 200,000 EVs. The first model to roll off the production line there is the electric luxury SUV Genesis GV90.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+  "link": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+  "data": "2026-12-03T14:35:49+00:00",
+  "sommario": "Hyundai released the first teaser image of the new Santa Fe. The updated SUV will launch next year and will include its first extended-range electric vehicle (EREV) option, promising a combined range of over 600 miles. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Data center integrity: Physical security for safeguarding the core",
+  "link": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core/",
+  "data": "2026-12-03T14:59:42+00:00",
+  "sommario": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Manutenzione auto elettriche: costi inferiori fino al 50% rispetto alle termiche",
+  "link": "https://www.vaielettrico.it/manutenzione-auto-elettriche-costi-inferiori-fino-al-50-rispetto-alle-termiche/",
+  "data": "2026-12-03T15:04:47+00:00",
+  "sommario": "In temini di manutenzione, le auto elettriche costano mediamente circa la metà di quelle a benzina o diesel… L'articolo Manutenzione auto elettriche: costi inferiori fino al 50% rispetto alle termiche proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+  "link": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/",
+  "data": "2026-12-03T15:09:30+00:00",
+  "sommario": "Will support utilities in managing rising data center demand",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "First German-made Chinese EVs could roll-off Opel’s production line in Eisenach, Le Monde says",
+  "link": "https://carnewschina.com/2026/12/03/first-german-made-chinese-evs-could-roll-off-opels-production-line-in-eisenach-le-monde-says/",
+  "data": "2026-12-03T15:10:11+00:00",
+  "sommario": "The first German-made production car would be a huge milestone. The post First German-made Chinese EVs could roll-off Opel’s production line in Eisenach, Le Monde says appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+  "link": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+  "data": "2026-12-03T15:12:54+00:00",
+  "sommario": "Companies to deploy GPU capacity for connectivity provider HDCO in Plano, Texas",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Tutta elettrica la flotta di Milano Ristorazione",
+  "link": "https://www.vaielettrico.it/tutta-elettrica-la-flotta-di-milano-ristorazione/",
+  "data": "2026-12-03T15:24:52+00:00",
+  "sommario": "Tutta elettrica la flotta di Milano Ristorazione, società del Comune che gestisce il servizio di refezione scolastica. Da… L'articolo Tutta elettrica la flotta di Milano Ristorazione proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "You can now buy BYD cars on AliExpress in UK",
+  "link": "https://carnewschina.com/2026/12/03/you-can-now-buy-byd-cars-on-aliexpress-in-uk/",
+  "data": "2026-12-03T15:30:39+00:00",
+  "sommario": "Range Rover from Temu, BYD from AliExpress, ... The post You can now buy BYD cars on AliExpress in UK appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+  "link": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
+  "data": "2026-12-03T15:44:00+00:00",
+  "sommario": "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years. The facility can produce up to 200,000 electric vehicles a year, starting with the flagship Genesis GV90. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+  "link": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+  "data": "2026-12-03T15:50:32+00:00",
+  "sommario": "Undisclosed funding part of vendor's Series C round",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Munters acquires chiller optimization software provider Exergenics",
+  "link": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+  "data": "2026-12-03T16:17:59+00:00",
+  "sommario": "Aussie firm develops optimization software for chiller plants in data centers",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Fiducia e coraggio restano i pilastri dei marchi più forti",
+  "link": "https://www.ilsole24ore.com/art/fiducia-e-coraggio-restano-pilastri-marchi-piu-forti-AJjRjVWC",
+  "data": "2026-12-03T16:54:54+00:00",
+  "sommario": "Quando tutti potranno personalizzare, prevedere e ottimizzare, queste capacità diventeranno la normalità, non più un vantaggio competitivo». Giovanni Ghelardi, ceo di Serviceplan Group Italia, legge così uno dei risultati del...",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Honda enters Indian electric car market with the Alpha EV",
+  "link": "https://www.electrive.com/2026/12/03/honda-enters-indian-electric-car-market-with-the-alpha-ev/",
+  "data": "2026-12-03T17:30:00+00:00",
+  "sommario": "A year after announcing the 0 α concept at the 2025 Japan Mobility Show, Honda has simultaneously unveiled and launched its production version, the Alpha - its first electric car in India.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Honda Alpha, altro Suv in arrivo nel 2027",
+  "link": "https://www.vaielettrico.it/honda-alpha-altro-suv-in-arrivo-nel-2027/",
+  "data": "2026-12-03T17:42:48+00:00",
+  "sommario": "Honda Alpha: dopo un inizio piuttosto complicato, il costruttore giapponese torna nell’elettrico con questo Suv. L’Alpha sarà prodotto… L'articolo Honda Alpha, altro Suv in arrivo nel 2027 proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "130 new EVs for New Mexico pay-per-mile fleet scheme",
+  "link": "https://www.electrive.com/2026/12/03/130-new-evs-for-new-mexico-pay-per-mile-fleet-scheme/",
+  "data": "2026-12-03T18:00:00+00:00",
+  "sommario": "The New Mexico Department of Transportation (NMDOT) has ordered 130 EVs through a service model that bundles vehicle funding, charging infrastructure and ongoing maintenance into a monthly payment based on mileage. Sustainability Partners, which holds the state's fleet electrification contract, has already delivered the first 30 vehicles.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "A Roma il drone notturno, trasporta organi, sangue e farmaci salvavita",
+  "link": "https://www.vaielettrico.it/a-roma-il-drone-notturno-trasporta-organi-sangue-e-farmaci-salvavita/",
+  "data": "2026-12-03T18:39:40+00:00",
+  "sommario": "Quando i droni trasportano la vita. Sacche di sangue, campioni biologici, una cornea destinata a un trapianto e… L'articolo A Roma il drone notturno, trasporta organi, sangue e farmaci salvavita proviene da Vaielettrico .",
+  "fonte": "Vaielettrico",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "L’AI conquista sempre più budget ma la partita si gioca sui risultati",
+  "link": "https://www.ilsole24ore.com/art/l-ai-conquista-sempre-piu-budget-ma-partita-si-gioca-risultati-AJfhcVWC",
+  "data": "2026-12-03T19:03:43+00:00",
+  "sommario": "Il punto non è decidere se usare l’intelligenza artificiale, ma capire se l’azienda sia davvero in grado di integrarla nel proprio modo di lavorare. Nei reparti marketing italiani è arrivata:...",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Volvo cuts its cheapest EX90 for 2027, pushing prices over $81,000",
+  "link": "https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/",
+  "data": "2026-12-03T19:45:40+00:00",
+  "sommario": "Volvo’s three-row electric SUV is getting more expensive. With the entry-level Single Motor Volvo EX90 out of the lineup for 2027, the most affordable trim starts at over $81,000. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
+  "link": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
+  "data": "2026-12-04T00:25:27+00:00",
+  "sommario": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewable energy at zero cost. In order ... [continued] The post The Solstice Project Expands Access to Zer",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Sustainability Partners Begins Delivery of 130 Electric Vehicles Ordered by New Mexico DOT",
+  "link": "https://cleantechnica.com/2026/12/03/sustainability-partners-begins-delivery-of-130-electric-vehicles-ordered-by-new-mexico-dot/",
+  "data": "2026-12-04T00:49:39+00:00",
+  "sommario": "Sustainability Partners (SP), a Public Benefit Company, announced today that the New Mexico Department of Transportation (NMDOT) executed its first order of 130 vehicles through SP’s Electric Vehicles as a Service™ (EVaaS) model. SP has delivered the first 30 vehicles and is building out the charging infrastructure to support them. ... [continued] The post Sustainability Partners Begins Delivery o",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Chery’s Jetour T2 launches in India as JSW Combat, starting from 44,100 USD",
+  "link": "https://carnewschina.com/2026/12/04/cherys-jetour-t2-launches-in-india-as-jsw-combat-starting-from-44100-usd/",
+  "data": "2026-12-04T02:30:42+00:00",
+  "sommario": "India's JSW bets on Chinese hardware and Indian ambition with 44,000 USD Combat PHEV. The post Chery’s Jetour T2 launches in India as JSW Combat, starting from 44,100 USD appeared first on CarNewsChina.com .",
+  "fonte": "CarNewsChina",
+  "italia": false,
+  "punti": 3
+ },
+ {
+  "titolo": "Triangolo industriale Nord-Ovest, la crescita passa per l’integrazione degli aeroporti",
+  "link": "https://www.ilsole24ore.com/art/triangolo-industriale-nord-ovest-crescita-passa-l-integrazione-aeroporti-AJ1caTbC",
+  "data": "2026-12-04T03:02:01+00:00",
+  "sommario": "Assolombarda, Unione industriali di Torino e Confindustria Genova sostengono la creazione di un maxi-polo con gli scali di Milano, Torino e Genova",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Ex Ilva, faro della Procura europea",
+  "link": "https://www.ilsole24ore.com/art/ex-ilva-faro-procura-europea-AJAX9zaC",
+  "data": "2026-12-04T04:10:49+00:00",
+  "sommario": "Siderurgia",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Il futuro del Made in Italy passa dalla conquista dei talenti",
+  "link": "https://www.ilsole24ore.com/art/il-futuro-made-italy-passa-conquista-talenti-AJFNKrZC",
+  "data": "2026-12-04T04:42:01+00:00",
+  "sommario": "L’Italia ha un problema di comunicazione. È il secondo Paese al mondo per numero di prodotti che conquistano un posto sul podio delle esportazioni globali. È il primo per influenza...",
+  "fonte": "Il Sole 24 Ore economia",
+  "italia": true,
+  "punti": 3
+ },
+ {
+  "titolo": "Time is running out for Massachusetts’ big energy affordability bill",
+  "link": "https://www.canarymedia.com/articles/affordability/time-running-out-massachusetts-energy-affordability-bill",
+  "data": "2026-12-02T03:30:00-05:00",
+  "sommario": "The clock is ticking for Massachusetts lawmakers to finalize a sprawling energy affordability package meant to help offset the state’s steep utility bills. Both the House and the Senate passed separate versions of the bill earlier this year, but after months of negotiations, the two chambers have yet to find common…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "This US startup is testing its novel carbon-capture system in Canada",
+  "link": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+  "data": "2026-12-02T08:00:00-05:00",
+  "sommario": "The holiday cards and cardboard packages now traveling to our mailboxes began their journeys at paper mills. These facilities burn lots of fossil fuels and woody waste to generate heat and electricity for draining, drying, and pressing pulp into sheets and boxes. All this makes mills emissions-intensive — and an…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "IPPs see power supply hedging, load management as keys to affordability",
+  "link": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
+  "data": "2026-12-02T10:13:51-05:00",
+  "sommario": "Independent power producers can offer utilities electricity at “a small fraction of new-build costs” but are not seeing great interest because utilities “don't earn a return on securing a good contract,” the CEO of Constellation said.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Lance restarts operations as cybersecurity incident 'contained'",
+  "link": "https://www.world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained",
+  "data": "2026-12-02T10:31:24+00:00",
+  "sommario": "Peninsula Energy has announced it is recommissioning operations at the Lance Uranium Project in Wyoming which were suspended due to a cyber security incident.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+  "link": "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand/",
+  "data": "2026-12-02T11:32:55+00:00",
+  "sommario": "The right-hand-drive Li Mega will officially launch in Hong Kong on December 9, with deliveries in Thailand expected to begin in the first quarter of 2027. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "DC council passes sweeping energy, utility reform legislation",
+  "link": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
+  "data": "2026-12-02T12:17:32-05:00",
+  "sommario": "The final version softens a provision that would have tied utilities’ return on equity to a fluctuating U.S. Treasury benchmark.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Up to 5.5t and all-wheel drive: Electric MAN TGE available to order from March",
+  "link": "https://www.electrive.com/2026/12/02/up-to-5-5t-and-all-wheel-drive-electric-man-tge-available-to-order-from-march/",
+  "data": "2026-12-02T13:05:29+00:00",
+  "sommario": "After a gap with no electrified model in this segment, from March 2027 onwards, MAN will again be offering an electric TGE in its lineup, targeting municipal operations, ambulances, or fire brigades. In collaboration with its Swiss development partner Flux, the Munich-based company is electrifying its diesel transporter in the 4.0- and 5.5-tonne segments. Order books are set to open in Germany, Au",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Škoda Group acquires parts of Bluebus – including employees",
+  "link": "https://www.electrive.com/2026/12/02/skoda-group-acquires-parts-of-bluebus-including-employees/",
+  "data": "2026-12-02T14:00:00+00:00",
+  "sommario": "Skoda Group has acquired selected assets of Bolloré subsidiary Bluebus. In addition, Skoda is also hiring specialised personnel from the company. The French conglomerate Bolloré announced in September that it would discontinue the production of electric buses at its subsidiary Bluebus.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "EV Drivers In Texas Can Charge For Free At Home. Here's How.",
+  "link": "https://insideevs.com/news/817433/txu-energy-chargescape-expands-free-ev-charging-program/",
+  "data": "2026-12-02T14:00:00+00:00",
+  "sommario": "BMW, Honda, Nissan, and Ford EV drivers can now charge at home for free thanks to an expanded program from TXU Energy and ChargeScape.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "BYD reportedly plans Hambach plant primarily for hybrid production",
+  "link": "https://www.electrive.com/2026/12/02/byd-reportedly-plans-hambach-plant-primarily-for-hybrid-production/",
+  "data": "2026-12-02T14:30:00+00:00",
+  "sommario": "BYD is in exclusive negotiations with Ineos Automotive regarding the purchase of the former Smart factory in Hambach, France. Even before the contract is signed, hints are already emerging about what BYD plans to do in Hambach. Hybrids are set to play a major role in these plans.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "VinFast Will Build a Factory in the Philippines",
+  "link": "https://cleantechnica.com/2026/12/02/vinfast-will-build-a-factory-in-the-philippines/",
+  "data": "2026-12-02T15:30:31+00:00",
+  "sommario": "They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, considered several locations in Luzon, including Batangas and established automotive manufacturing areas in Calabarzon, before signing a preliminary agreement with the Bases Conversion and Development Authority (BCDA) ... [continued] The post V",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+  "link": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+  "data": "2026-12-02T17:15:35+00:00",
+  "sommario": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Congress passes energy permitting reform and it’s (probably?) a good thing",
+  "link": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
+  "data": "2026-12-02T18:35:49+00:00",
+  "sommario": "Congress has passed a massive energy permitting reform package, in a rare example of bipartisanship. The bill will make it easier to build energy projects of all sorts – both fossil fuel and renewable. Here’s why that’s probably a good thing. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
+  "link": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
+  "data": "2026-12-02T18:48:38+00:00",
+  "sommario": "General Motors will reportedly end production of its most affordable electric car, the Chevy Bolt EV , next month after a disappointing return. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Europe Just Reached An EV Milestone The U.S. Is Years Away From",
+  "link": "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/",
+  "data": "2026-12-02T18:56:40+00:00",
+  "sommario": "Across the Atlantic, electric cars outsold gas vehicles over a full year for the first time ever.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Another Volkswagen Group EV is on its way out in the US",
+  "link": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+  "data": "2026-12-02T20:51:07+00:00",
+  "sommario": "The Q4 e-tron , Audi’s most affordable electric SUV, has been discontinued for the 2027 model year. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Energy permitting reform could reshape the U.S. solar market, but with trade-offs",
+  "link": "https://www.solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs/",
+  "data": "2026-12-03T01:47:28+00:00",
+  "sommario": "The Bipartisan American Affordability and Jobs Act (BAAJA) has moved from a Senate proposal to a federal permitting overhaul with significant consequences for the U.S. solar industry. The House passed the legislation 249-176 on Dec. 1, sending it to the President. While the bill is not yet law as of Dec. 2, its passage marks… The post Energy permitting reform could reshape the U.S. solar market, b",
+  "fonte": "Solar Power World",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Nio expects next major product cycle to begin in Q2 2027",
+  "link": "https://cnevpost.com/2026/12/03/nio-next-major-product-cycle-q2-2027/",
+  "data": "2026-12-03T03:50:09+00:00",
+  "sommario": "Nio plans to launch the all-new ET5 Touring, the all-new ES6, and a new strategic Onvo model in the second quarter of 2027 to boost sales volume and gross margins. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Washington will push homeowners to install heat pumps when ACs break",
+  "link": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
+  "data": "2026-12-03T04:00:00-05:00",
+  "sommario": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council greenlit a landmark provision that will encourage homeowners to replace ACs with heat pumps under its latest building energy standards, which…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "2026 Ride Rewind: Look Back on Your Year with Waymo",
+  "link": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/",
+  "data": "2026-12-03T04:19:13+00:00",
+  "sommario": "2026 wasn’t just a year of miles—it was a year of moments. We danced through Miami with Camila Cabello, rolled into Halloween with Christina Aguilera, ferried soccer fans during the first autonomous World Cup, and cheered alongside San Francisco for the WNBA Champion Valkyries. But the real story of 2026 ... [continued] The post 2026 Ride Rewind: Look Back on Your Year with Waymo appeared first on",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Pony AI partners with Bolt to bring robotaxis to Spain",
+  "link": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
+  "data": "2026-12-03T05:05:52+00:00",
+  "sommario": "The first vehicles are expected to arrive in Malaga, Spain, in the first quarter of 2027, expanding Pony AI's European footprint to 4 countries. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Nio's all-new ET5 Touring to begin deliveries in April 2027 with major upgrades, president says",
+  "link": "https://cnevpost.com/2026/12/03/nio-new-et5-touring-begin-deliveries-april-2027-major-upgrades/",
+  "data": "2026-12-03T08:10:14+00:00",
+  "sommario": "The all-new ET5 Touring will debut and open for pre-orders at Nio Day 2026 on December 19, with test drives starting in March 2027. For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "ISO-NE aims at market reforms that enable power plant investment",
+  "link": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
+  "data": "2026-12-03T09:16:51-05:00",
+  "sommario": "New England is “a really tough place” to invest, but it’s unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners’ Andrew Gilbert.",
+  "fonte": "Utility Dive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Zeekr 007 GT goes on sale in Australia, expanding overseas footprint to 18 countries",
+  "link": "https://cnevpost.com/2026/12/03/zeekr-007-gt-goes-on-sale-australia/",
+  "data": "2026-12-03T09:41:29+00:00",
+  "sommario": "The all-electric shooting brake enters the Australian market as the Zeekr 7GT, starting at AUD 55,900 ($37,030). For details, please visit CnEVPost (cnev.co).",
+  "fonte": "CnEVPost",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "IKEA and Maersk electrify container transport in Spain",
+  "link": "https://www.electrive.com/2026/12/03/ikea-and-maersk-electrify-container-transport-in-spain/",
+  "data": "2026-12-03T11:31:13+00:00",
+  "sommario": "Ikea and Maersk are working to electrify hinterland transport for several thousand containers per year in Spain. Up to ten electric trucks will handle last mile logistics between the rail terminal and a warehouse for Ikea products destined for the Spanish market.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "The Slate Truck Is Getting An Optional Solar Tonneau Cover",
+  "link": "https://insideevs.com/news/817376/slate-truck-solar-tonneau-cover/",
+  "data": "2026-12-03T12:01:00+00:00",
+  "sommario": "Worksport’s purpose-built solid tonneau cover is compatible with all portable power stations and bolts onto the truck’s bed rails.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Why are California regulators rubber-stamping utility rate hikes?",
+  "link": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+  "data": "2026-12-03T13:00:00-05:00",
+  "sommario": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to freeze utility rates and aggressively polic e rising utility costs when he takes…",
+  "fonte": "Canary Media",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "BYD delays production at Hungary plant to 2027",
+  "link": "https://www.electrive.com/2026/12/03/byd-delays-production-at-hungary-plant-to-2027/",
+  "data": "2026-12-03T13:04:15+00:00",
+  "sommario": "At its new plant in Szeged, southern Hungary, BYD will now launch vehicle production in 2027. This timeline was revealed in a Facebook post by Hungarian Prime Minister Péter Magyar following discussions with BYD's management.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "ConverDyn agreement sees Antares secure its fuel supply",
+  "link": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+  "data": "2026-12-03T13:48:45+00:00",
+  "sommario": "A uranium procurement and conversion agreement with ConverDyn means Antares has now invested across the entire US fuel supply chain, reducing supply risk for its planned deployment of microreactors.",
+  "fonte": "World Nuclear News",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "VinFast to produce electric cars in Mexico at COMPAS plant",
+  "link": "https://www.electrive.com/2026/12/03/vinfast-to-produce-electric-cars-in-mexico-at-compas-plant/",
+  "data": "2026-12-03T14:00:00+00:00",
+  "sommario": "Vietnamese automaker VinFast, part of homegrown conglomerate Vingroup, has announced plans to manufacture electric cars in Mexico. The company will acquire a plant owned by COMPAS, a 50:50 joint venture between Mercedes-Benz Group and Nissan, for the latest step in its efforts to expand its global production network.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+  "link": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+  "data": "2026-12-03T14:00:00+00:00",
+  "sommario": "Ford's $28,350 EV pickup will offer hands-free driving from highway on-ramp to off-ramp at launch, the company announced on Thursday.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "MG IM5 test drive: 553 kW and 268 km/h for €58,990",
+  "link": "https://www.electrive.com/2026/12/03/mg-im5-test-drive-553-kw-and-268-km-h-for-e58990/",
+  "data": "2026-12-03T17:00:00+00:00",
+  "sommario": "Since summer 2026, MG has been selling a business sedan with 800-volt technology, all-wheel steering, and a power output of up to 553 kW. The rear-wheel-drive version is available for €53,990 euros, and the all-wheel-drive version for €58,990 euros. During the first test drive in the French Jura, the MG IM5 demonstrates that it delivers on its performance specifications. However, the lack of one-p",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say",
+  "link": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
+  "data": "2026-12-03T17:50:17+00:00",
+  "sommario": "Owners of older EVs say they still get close to the range they remember from new.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Stellantis CEO elected as new ACEA president",
+  "link": "https://www.electrive.com/2026/12/03/stellantis-ceo-elected-as-new-acea-president/",
+  "data": "2026-12-03T18:30:00+00:00",
+  "sommario": "The European Automobile Manufacturers' Association (ACEA) has elected Stellantis CEO Antonio Filosa as its new president. He will assume office on January 1, 2027, succeeding Mercedes-Benz CEO Ola Källenius, who led the association for the past two years.",
+  "fonte": "electrive",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "BYD reaffirms Hungary EV factory, but production slips to 2027",
+  "link": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
+  "data": "2026-12-03T18:31:39+00:00",
+  "sommario": "BYD founder and chairman Wang Chuanfu met Hungary’s new prime minister, Péter Magyar, in Budapest on Wednesday to reaffirm the company’s “solid commitment” to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year. What it doesn’t have yet is production. After the meeting, Magyar said BYD’s first European car factory will start operating in 2027. BYD originally t",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
+  "link": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/",
+  "data": "2026-12-03T21:46:28+00:00",
+  "sommario": "Chevrolet unveiled the new Joy EV for the first time at an event in Brazil, reviving the popular nameplate as an entry-level electric hatch that will be built in South America. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Capital One is offering 25% back on an Electrify America charge",
+  "link": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
+  "data": "2026-12-03T22:22:04+00:00",
+  "sommario": "If you carry a Capital One credit card, your next Electrify America fast-charging stop could cost a little less. Eligible cardholders can get 25% back on one charging session through February 28, 2027. On a $30 charge, that’s $7.50 back as a statement credit. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
+  "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
+  "data": "2026-12-04T00:03:25+00:00",
+  "sommario": "In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsoft, to name just a few. The institutions, organizations, and companies affected were quick to attribute most of these ... [continued] The post Artisanal PV Imagines Solar Carport Configuration for Apocaly",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
+  "link": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
+  "data": "2026-12-04T00:42:50+00:00",
+  "sommario": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across utility-scale solar and emerging mission-critical applications. TIMBERLAKE, N.C. — The energy industry faces two increasingly important challenges: delivering reliable electricity ..",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "Trump Fails To Fight Offshore Wind Turbines, Again",
+  "link": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/",
+  "data": "2026-12-04T04:44:00+00:00",
+  "sommario": "After blowing hard against the offshore wind industry since taking office last year, US President Donald Trump is suddenly changing his tune with the signing of the new BAAJA bill. What gives? The post Trump Fails To Fight Offshore Wind Turbines, Again appeared first on CleanTechnica .",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 2
+ },
+ {
+  "titolo": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
+  "link": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
+  "data": "2026-12-02T09:26:40+00:00",
+  "sommario": "The rear-wheel-drive EX90 survived for just one model year.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Hyundai's Robotaxi Service Is Now Fully Driverless",
+  "link": "https://insideevs.com/news/817492/hyundai-motional-driverless-taxi-las-vegas-rides/",
+  "data": "2026-12-02T13:00:00+00:00",
+  "sommario": "Motional, the automaker’s robotaxi startup, is offering autonomous rides in Hyundai Ioniq 5 EVs in Las Vegas.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Used Gas Cars Have More Major Issues Than Used EVs: Study",
+  "link": "https://insideevs.com/news/817517/uk-survey-gas-vs-ev/",
+  "data": "2026-12-02T13:29:01+00:00",
+  "sommario": "According to a new study out of the UK, used EVs have more problems than used gas vehicles. But the gas cars see more severe issues.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Chery’s iCAUR Launched in the Philippines",
+  "link": "https://cleantechnica.com/2026/12/02/cherys-icaur-launched-in-the-philippines/",
+  "data": "2026-12-02T13:29:19+00:00",
+  "sommario": "Two electrified SUV strategies in a market already full of choices Chery Group’s iCAUR brand has entered the Philippine market with two SUVs that take different approaches to electric mobility: a fully electric model and a range-extended vehicle that uses a gasoline engine to generate electricity. The V23 and V27 ... [continued] The post Chery’s iCAUR Launched in the Philippines appeared first on ",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
+  "link": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
+  "data": "2026-12-02T14:17:49+00:00",
+  "sommario": "Motional has removed the safety driver from its Hyundai Ioniq 5 robotaxis on Uber in Las Vegas. Starting today, Uber riders in the city can be matched with a Motional vehicle that has nobody behind the wheel. It’s a real comeback for a company that was on life support two years ago. And it lands just as Uber’s most important autonomy partner, Waymo, gets ready to sell rides in its Uber cities thro",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+  "link": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+  "data": "2026-12-02T14:59:13+00:00",
+  "sommario": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is contested: the re-election of board chair Robyn Denholm, which both ISS and Glass Lewis recommend voting against. Denholm is also one of the three directors negotiating Tesla’s merger with SpaceX. If she’s re-elected, she keeps her seat until 2029",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "BAAJA passes in the House; landmark federal permitting reform bill heads to the President’s desk",
+  "link": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-passes-in-the-house-landmark-federal-permitting-reform-bill-heads-to-the-presidents-desk/",
+  "data": "2026-12-02T17:07:46+00:00",
+  "sommario": "The U.S. House of Representatives has passed the Bipartisan American Affordability and Jobs Act of 2026, billed as a \"generational\" overhaul of federal permitting for large energy and infrastructure projects.",
+  "fonte": "Renewable Energy World",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+  "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+  "data": "2026-12-02T20:11:09+00:00",
+  "sommario": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility meant to house it isn’t ready, according to a new report from The Information (paywalled). The same report describes roughly 300 SpaceX and Tesla employees working on Terafab as a single team in Austin, and the project is sha",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Mercedes And Meta Want To Make Smart Glasses Work With Your Car",
+  "link": "https://insideevs.com/news/817571/mercedes-benz-meta-glasses-partnership/",
+  "data": "2026-12-02T23:37:24+00:00",
+  "sommario": "Mercedes is partnering with Facebook's parent company to funnel your navigation instructions and calls directly to your smart glasses.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Hot Water, Done Right: Meet the 2026 Excellence in Advanced Water Heating Award Winners",
+  "link": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/",
+  "data": "2026-12-03T01:18:25+00:00",
+  "sommario": "Heat pump water heaters (HPWHs) use 75% less energy than conventional water heaters, cutting energy use, long-term costs, and emissions while still meeting hot water needs. The Advanced Water Heating Initiative’s (AWHI) 2026 Excellence in Advanced Water Heating Awards celebrated the individuals and organizations putting this technology to work, from ... [continued] The post Hot Water, Done Right: ",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+  "link": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+  "data": "2026-12-03T04:35:05+00:00",
+  "sommario": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren’t just critical for supplying the state—they also move transportation fuels between islands. Hawaii’s only refinery, Par Hawaii, has an atmospheric crude ... [continued] The post Hawaii Impor",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+  "link": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+  "data": "2026-12-03T09:44:56+00:00",
+  "sommario": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward . That’s certainly the approach taken by Lyric Cycles, which has just unveiled its new Vinyl electric motorcycle , a retro-inspired café racer packing some surprisingly impressive performance into a lightweight package. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Verizon pairs with Boldyn to bolster New York's 5G subway coverage",
+  "link": "https://www.datacenterdynamics.com/en/news/verizon-pairs-with-boldyn-to-bolster-new-yorks-5g-subway-coverage/",
+  "data": "2026-12-03T12:15:30+00:00",
+  "sommario": "Provides a coverage boost for commuters in Brooklyn, Queens, and Lower Manhattan",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Exus secures additional equity investment from Partners Group to support digital infrastructure arm",
+  "link": "https://www.datacenterdynamics.com/en/news/exus-secures-additional-equity-investment-from-partners-group-to-support-digital-infrastructure-arm/",
+  "data": "2026-12-03T12:30:38+00:00",
+  "sommario": "Partners acquired Exus in 2023",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Google Cloud cleared for NATO restricted workloads",
+  "link": "https://www.datacenterdynamics.com/en/news/google-cloud-cleared-for-nato-restricted-workloads/",
+  "data": "2026-12-03T12:34:57+00:00",
+  "sommario": "Joins Microsoft and AWS",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Virgin Media O2 rolls out 1,000th Giga site in UK",
+  "link": "https://www.datacenterdynamics.com/en/news/virgin-media-o2-rolls-out-1000th-giga-site-in-uk/",
+  "data": "2026-12-03T15:30:40+00:00",
+  "sommario": "Reaches the milestone in Scarborough",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+  "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+  "data": "2026-12-03T16:10:26+00:00",
+  "sommario": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus. Tesla’s cars are ",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "GlobalConnect beefs up Norwegian fiber network with 446km of new routes",
+  "link": "https://www.datacenterdynamics.com/en/news/globalconnect-beefs-up-norwegian-fiber-network-with-446km-of-new-routes/",
+  "data": "2026-12-03T16:29:35+00:00",
+  "sommario": "As company seeks to expand its Nordic network",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Danish telco TDC Net confirms 2029 switch-off date for 2G network",
+  "link": "https://www.datacenterdynamics.com/en/news/danish-telco-tdc-net-confirms-2029-switch-off-date-for-2g-network/",
+  "data": "2026-12-03T16:31:16+00:00",
+  "sommario": "M2M services still rely on the technology",
+  "fonte": "DatacenterDynamics",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "First Drive of the Volvo XC90 Long-Range Plug-In Hybrid",
+  "link": "https://cleantechnica.com/2026/12/03/first-drive-of-the-volvo-xc90-long-range-plug-in-hybrid/",
+  "data": "2026-12-03T17:14:04+00:00",
+  "sommario": "Volvo first showed off the new XC90 Long-Range Plug-In Hybrid at an exclusive global event in London we attended back in September. They’ve had a few months to get it sorted, so they invited us out to Copenhagen to be some of the first people outside of Volvo to drive ... [continued] The post First Drive of the Volvo XC90 Long-Range Plug-In Hybrid appeared first on CleanTechnica .",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
+  "link": "https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+  "data": "2026-12-03T17:32:36+00:00",
+  "sommario": "Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean there isn’t a ton of extended Green Deals from the last week that are offering a prolonged opportunity to save on various EVs, power stations, tools, and more. The savings train is nowhere ready to leave the station, with several sales/deals slated to continue up through December 7. We’ll be updating this hub throughout th",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Sierra Club Statement on Ohio Senate Bill 151",
+  "link": "https://cleantechnica.com/2026/12/03/sierra-club-statement-on-ohio-senate-bill-151/",
+  "data": "2026-12-03T17:36:08+00:00",
+  "sommario": "COLUMBUS, Ohio — Sierra Club released the following statement in response to the Ohio State Legislature’s passage of Senate Bill 151, which was amended to include the language of House Bill 1041. The legislation will undermine Ohio’s constitution and contract law in support of one utility’s inadequate preparation to meet ... [continued] The post Sierra Club Statement on Ohio Senate Bill 151 appear",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+  "link": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
+  "data": "2026-12-03T18:12:52+00:00",
+  "sommario": "Police say they aren't sure that they can actually charge the serial egger with a crime.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+  "link": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
+  "data": "2026-12-03T18:28:55+00:00",
+  "sommario": "The chip was reportedly developed specifically for Toyota. But the automaker is still figuring out its self-driving roadmap.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+  "link": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+  "data": "2026-12-03T20:38:53+00:00",
+  "sommario": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black workers, including in pay and promotions, was “standard operating procedure” at the Fremont factory and across Tesla’s California operations. The New York Times broke the news yesterday, and Reuters followed today. If Borkon ",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+  "link": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
+  "data": "2026-12-03T21:34:23+00:00",
+  "sommario": "Elon Musk addressed the Cybertruck’s end at Tesla’s annual shareholder meeting today, after shareholders in the room made it clear they weren’t happy about it. He defended the switch to the Cybercab, claiming it will make 10 times the profit of the Cybertruck. Then he softened it. Musk said the Cybertruck line won’t stop until next summer and that Tesla will see, which leaves the door open to keep",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
+  "link": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+  "data": "2026-12-03T22:33:21+00:00",
+  "sommario": "Toyota is sweetening the deal on its bigger bZ Woodland this month with $1,000 off and 0% APR, making the more powerful electric SUV look like an even better buy than the standard Toyota bZ. more…",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+  "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+  "data": "2026-12-03T23:01:38+00:00",
+  "sommario": "Musk said Tesla hasn't yet finished the software required for a personally owned Cybercab not to get stuck yet.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+  "link": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
+  "data": "2026-12-03T23:32:51+00:00",
+  "sommario": "A bipartisan bill will go to vote in the House next week, potentially banning Chinese cars until at least 2042.",
+  "fonte": "InsideEVs",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Chinese Brands At Auto Guangzhou Compete For The Future",
+  "link": "https://cleantechnica.com/2026/12/03/chinese-brands-at-auto-guangzhou-compete-for-the-future/",
+  "data": "2026-12-03T23:43:44+00:00",
+  "sommario": "Chinese automakers at the Guangzhou Auto Show are increasingly focused on establishing themselves in an EV-dominated future, even if the rate of new model introductions seems to have slowed versus last year. Earlier this week, I explored foreign brands at the show. In comparison, Chinese brands seem to be embracing ... [continued] The post Chinese Brands At Auto Guangzhou Compete For The Future ap",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+  "link": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
+  "data": "2026-12-04T00:41:14+00:00",
+  "sommario": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTuber Marques Brownlee (MKBHD), which runs out on December 31. His other Cybercab answers didn’t help. Shareholders asked how to insure the vehicle and when they could run their own fleets, and they got",
+  "fonte": "Electrek",
+  "italia": false,
+  "punti": 1
+ },
+ {
+  "titolo": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode",
+  "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
+  "data": "2026-12-04T02:30:37+00:00",
+  "sommario": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
+  "fonte": "CleanTechnica",
+  "italia": false,
+  "punti": 1
+ }
+]
