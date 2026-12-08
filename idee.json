@@ -1,45 +1,45 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-08",
  "idee": [
   {
-   "titolo": "L’angolo dell’idrogeno: HydrogenPro dichiara bancarotta",
-   "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/07/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
-   "uscita": "2026-12-07",
-   "dove": "Sicilia",
-   "sommario": "Tra le altre notizie, Orica e HD Hydrogen si sono assicurate finanziamenti e l'Azerbaigian potrebbe iniziare a esportare idrogeno verde nel 2036. Alcuni ricercatori hanno individuato una potenziale capacità di stoccaggio sotterraneo di idrogeno in Sicilia, mentre sono iniziati i lavori del progetto di idrogeno e ammoni…"
+   "titolo": "Chile to combine solar, batteries, green hydrogen for data center backup",
+   "fonte": "pv magazine",
+   "link": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
+   "uscita": "2026-12-08",
+   "dove": "Germania",
+   "sommario": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for data center backup a…"
   },
   {
-   "titolo": "Un BESS di Energy SpA per la filiera del Parmigiano Reggiano",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/articoli/bess-energy-spa-per-filiera-parmigiano-reggiano/",
-   "uscita": "2026-12-07",
-   "dove": "Reggio Emilia",
-   "sommario": "La Latteria Valle di Cavriago, che produce Parmigiano Reggiano in provincia di Reggio Emilia, ha integrato il proprio impianto fotovoltaico con un sistema di accumulo Energy zeroCO2 XL Shell 100 da 60 kW di potenza e 109 kWh di capacità (foto a destra). L’installazione del sistema di energy storage, prodotto dall’azien…"
+   "titolo": "UK residential batteries are on a charge",
+   "fonte": "ESS News",
+   "link": "https://www.ess-news.com/2026/12/08/uk-residential-batteries-are-on-a-charge/",
+   "uscita": "2026-12-08",
+   "dove": "Regno Unito",
+   "sommario": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. The post UK residentia…"
   },
   {
-   "titolo": "Efficientamento energetico di un edificio scolastico a Frosinone",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/documenti/efficientamento-energetico-di-un-edificio-scolastico-a-frosinone/",
-   "uscita": "2026-12-07",
-   "dove": "Frosinone",
-   "sommario": "Procedura aperta per l’affidamento dei lavori relativi all’intervento di efficientamento energetico della scuola secondaria di primo grado “Campo Coni” in via Grappelli 3 a Frosinone. Importo: 904.750 € Scadenza: 15/12/2026 Bando (zip) Bandi del giorno Archivio Bandi Per gare di appalto in altri settori: Infoplus The p…"
+   "titolo": "Energiebauern connects 80.5 MWh battery to German grid, plans expansion",
+   "fonte": "ESS News",
+   "link": "https://www.ess-news.com/2026/12/08/energiebauern-connects-80-5-mwh-battery-to-german-grid-plans-expansion/",
+   "uscita": "2026-12-08",
+   "dove": "Germania",
+   "sommario": "Energiebauern has commissioned an 80.5 MWh battery storage system in Friedberg, Germany, bringing its installed storage capacity to more than 640 MWh. It plans further investments to increase that figure to around 1 GWh within two years. The post Energiebauern connects 80.5 MWh battery to German grid, plans expansion a…"
   },
   {
-   "titolo": "Sardegna, la parabola mineraria delle zone secondarie, tra il vissuto dei protagonisti e libri di memoria",
+   "titolo": "Scala, incassi record per la prima di Otello",
    "fonte": "Il Sole 24 Ore economia",
-   "link": "https://www.ilsole24ore.com/art/sardegna-parabola-mineraria-zone-secondarie-il-vissuto-protagonisti-e-libri-memoria-AJstgvPC",
-   "uscita": "2026-12-06",
-   "dove": "Sardegna",
-   "sommario": "Alla visione “tradizionale” del lavoro in miniera ha contrapposto quella “matematica”, basata su calcoli e innovazione. Con un’attenzione particolare alla prospettiva e al futuro dei siti considerati secondari o meno..."
+   "link": "https://www.ilsole24ore.com/art/scala-incassi-record-la-prima-otello-AJG45WfC",
+   "uscita": "2026-12-08",
+   "dove": "Italia",
+   "sommario": "Oltre 2,9 milioni di euro, con 1.909 presenze. Gli extra ricavi serviranno a orafforzare le politiche di inclusione del teatro"
   },
   {
-   "titolo": "Veneto, incentivi anti-smog anche a benzina, diesel e ibride: fino a 15mila€ per l’elettrico",
-   "fonte": "Vaielettrico",
-   "link": "https://www.vaielettrico.it/veneto-incentivi-anti-smog-anche-a-benzina-diesel-e-ibride-fino-a-15milae-per-lelettrico/",
-   "uscita": "2026-12-06",
-   "dove": "Veneto",
-   "sommario": "La Regione Veneto stanzia 8 milioni per migliorare la qualità dell’aria, visto che è stato evitato il blocco… L'articolo Veneto, incentivi anti-smog anche a benzina, diesel e ibride: fino a 15mila€ per l’elettrico proviene da Vaielettrico ."
+   "titolo": "Acquisto di trasformatori MT/BT per Deval s.p.a. in Valle d’Aosta",
+   "fonte": "QualEnergia",
+   "link": "https://www.qualenergia.it/pro/documenti/acquisto-di-trasformatori-mt-bt-per-deval-s-p-a-in-valle-daosta/",
+   "uscita": "2026-12-07",
+   "dove": "Aosta",
+   "sommario": "Contratto quadro per l’acquisto di trasformatori MT/BT. Ente appaltante: DEVAL S.p.A. Importo: 1.493.140 € Scadenza: 11/1/2027 Bando (pdf) Bandi del giorno Archivio Bandi Per gare di appalto in altri settori: Infoplus The post Acquisto di trasformatori MT/BT per Deval s.p.a. in Valle d’Aosta first appeared on QualEnerg…"
   }
  ]
 }
