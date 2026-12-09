@@ -1,45 +1,45 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "idee": [
   {
-   "titolo": "Chile to combine solar, batteries, green hydrogen for data center backup",
-   "fonte": "pv magazine",
-   "link": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
-   "uscita": "2026-12-08",
-   "dove": "Germania",
-   "sommario": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for data center backup a…"
-  },
-  {
-   "titolo": "UK residential batteries are on a charge",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/08/uk-residential-batteries-are-on-a-charge/",
-   "uscita": "2026-12-08",
-   "dove": "Regno Unito",
-   "sommario": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products. The post UK residentia…"
-  },
-  {
-   "titolo": "Energiebauern connects 80.5 MWh battery to German grid, plans expansion",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/08/energiebauern-connects-80-5-mwh-battery-to-german-grid-plans-expansion/",
-   "uscita": "2026-12-08",
-   "dove": "Germania",
-   "sommario": "Energiebauern has commissioned an 80.5 MWh battery storage system in Friedberg, Germany, bringing its installed storage capacity to more than 640 MWh. It plans further investments to increase that figure to around 1 GWh within two years. The post Energiebauern connects 80.5 MWh battery to German grid, plans expansion a…"
-  },
-  {
-   "titolo": "Scala, incassi record per la prima di Otello",
-   "fonte": "Il Sole 24 Ore economia",
-   "link": "https://www.ilsole24ore.com/art/scala-incassi-record-la-prima-otello-AJG45WfC",
-   "uscita": "2026-12-08",
+   "titolo": "Cosa comportano gli scenari Terna al 2040 per i ricavi di fotovoltaico, eolico e accumuli in Italia",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/09/cosa-comportano-gli-scenari-terna-al-2040-per-i-ricavi-di-fotovoltaico-eolico-e-accumuli-in-italia/",
+   "uscita": "2026-12-09",
    "dove": "Italia",
-   "sommario": "Oltre 2,9 milioni di euro, con 1.909 presenze. Gli extra ricavi serviranno a orafforzare le politiche di inclusione del teatro"
+   "sommario": "Simulati ora per ora con il modello di mercato paneuropeo di WSP, i due scenari Terna portano il prezzo dell’elettricità in Italia su livelli simili al 2040. Il valore del fotovoltaico però continua a scendere, i ricavi delle batterie toccano un minimo a metà degli anni '30 prima di risalire e l’Italia diventa importat…"
   },
   {
-   "titolo": "Acquisto di trasformatori MT/BT per Deval s.p.a. in Valle d’Aosta",
+   "titolo": "A Macomer altri 21 kW per gli uffici postali sardi",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/09/a-macomer-altri-21-kw-per-gli-uffici-postali-sardi/",
+   "uscita": "2026-12-09",
+   "dove": "Sardegna",
+   "sommario": "Con il nuovo impianto di Macomer, la potenza fotovoltaica delle 22 sedi di Poste Italiane censite in Sardegna raggiunge circa 0,71 MW. A livello nazionale il gruppo punta a 1.300 installazioni entro fine 2026."
+  },
+  {
+   "titolo": "Rinnovabili: il Governo le approva, la Sardegna le contesta",
    "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/documenti/acquisto-di-trasformatori-mt-bt-per-deval-s-p-a-in-valle-daosta/",
-   "uscita": "2026-12-07",
-   "dove": "Aosta",
-   "sommario": "Contratto quadro per l’acquisto di trasformatori MT/BT. Ente appaltante: DEVAL S.p.A. Importo: 1.493.140 € Scadenza: 11/1/2027 Bando (pdf) Bandi del giorno Archivio Bandi Per gare di appalto in altri settori: Infoplus The post Acquisto di trasformatori MT/BT per Deval s.p.a. in Valle d’Aosta first appeared on QualEnerg…"
+   "link": "https://www.qualenergia.it/pro/articoli-pro/rinnovabili-governo-approva-sardegna-contesta/",
+   "uscita": "2026-12-09",
+   "dove": "Sardegna",
+   "sommario": "Regione Sardegna e Governo nazionale si scontrano ancora sul tema delle energie rinnovabili. L’ultima frizione tra le parti riguarda il Consiglio dei ministri del 3 dicembre scorso, quando è stato accordato il giudizio di compatibilità ambientale a un pompaggio idroelettrico da 350 MW, sette progetti di agrivoltaico pe…"
+  },
+  {
+   "titolo": "Legge aree Idonee Toscana, il testo pubblicato nel BURT",
+   "fonte": "Rinnovabili.it",
+   "link": "https://www.rinnovabili.it/energia/infrastrutture/legge-aree-idonee-toscana-testo/",
+   "uscita": "2026-12-09",
+   "dove": "Toscana",
+   "sommario": "La Regione Toscana ha pubblicato sul proprio Bollettino ufficiale il testo della L.R. 3 dicembre 2026, n. 35, varando la nuova disciplina sulle aree idonee per le fonti rinnovabili e sulla semplificazione amministrativa. Il provvedimento puntella l'obiettivo di raggiungere almeno 4,25 GW di nuova potenza al 2030 ridand…"
+  },
+  {
+   "titolo": "PPC Group brings Greece’s first four-hour battery online",
+   "fonte": "ESS News",
+   "link": "https://www.ess-news.com/2026/12/09/ppc-group-brings-greeces-first-four-hour-battery-online/",
+   "uscita": "2026-12-09",
+   "dove": "Grecia",
+   "sommario": "Greek utility Public Power Corporation (PPC) has commissioned a 50 MW / 200 MWh battery energy storage system (BESS) at a former coal plant. The post PPC Group brings Greece’s first four-hour battery online appeared first on Energy Storage ."
   }
  ]
 }
