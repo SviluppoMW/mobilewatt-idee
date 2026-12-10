@@ -1,45 +1,45 @@
 {
- "data": "2026-12-09",
+ "data": "2026-12-10",
  "idee": [
   {
-   "titolo": "Cosa comportano gli scenari Terna al 2040 per i ricavi di fotovoltaico, eolico e accumuli in Italia",
+   "titolo": "BESS nella Tuscia, 13 impianti e progetti censiti per oltre 1,6 GW",
    "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/09/cosa-comportano-gli-scenari-terna-al-2040-per-i-ricavi-di-fotovoltaico-eolico-e-accumuli-in-italia/",
-   "uscita": "2026-12-09",
+   "link": "https://www.pv-magazine.it/2026/12/10/bess-nella-tuscia-13-impianti-e-progetti-censiti-per-oltre-16-gw/",
+   "uscita": "2026-12-10",
    "dove": "Italia",
-   "sommario": "Simulati ora per ora con il modello di mercato paneuropeo di WSP, i due scenari Terna portano il prezzo dell’elettricità in Italia su livelli simili al 2040. Il valore del fotovoltaico però continua a scendere, i ricavi delle batterie toccano un minimo a metà degli anni '30 prima di risalire e l’Italia diventa importat…"
+   "sommario": "La richiesta di audizioni sul sistema di accumulo da 201,6 MW a Grotte Santo Stefano riporta l’attenzione sulla diffusione dei BESS nel Viterbese. A Tuscania risultano autorizzati cinque impianti per 816,2 MW, mentre a Montalto di Castro Enel si è aggiudicata l’intero contingente Centro Sud del Macse 2029."
   },
   {
-   "titolo": "A Macomer altri 21 kW per gli uffici postali sardi",
-   "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/09/a-macomer-altri-21-kw-per-gli-uffici-postali-sardi/",
-   "uscita": "2026-12-09",
-   "dove": "Sardegna",
-   "sommario": "Con il nuovo impianto di Macomer, la potenza fotovoltaica delle 22 sedi di Poste Italiane censite in Sardegna raggiunge circa 0,71 MW. A livello nazionale il gruppo punta a 1.300 installazioni entro fine 2026."
-  },
-  {
-   "titolo": "Rinnovabili: il Governo le approva, la Sardegna le contesta",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/rinnovabili-governo-approva-sardegna-contesta/",
-   "uscita": "2026-12-09",
-   "dove": "Sardegna",
-   "sommario": "Regione Sardegna e Governo nazionale si scontrano ancora sul tema delle energie rinnovabili. L’ultima frizione tra le parti riguarda il Consiglio dei ministri del 3 dicembre scorso, quando è stato accordato il giudizio di compatibilità ambientale a un pompaggio idroelettrico da 350 MW, sette progetti di agrivoltaico pe…"
-  },
-  {
-   "titolo": "Legge aree Idonee Toscana, il testo pubblicato nel BURT",
-   "fonte": "Rinnovabili.it",
-   "link": "https://www.rinnovabili.it/energia/infrastrutture/legge-aree-idonee-toscana-testo/",
-   "uscita": "2026-12-09",
-   "dove": "Toscana",
-   "sommario": "La Regione Toscana ha pubblicato sul proprio Bollettino ufficiale il testo della L.R. 3 dicembre 2026, n. 35, varando la nuova disciplina sulle aree idonee per le fonti rinnovabili e sulla semplificazione amministrativa. Il provvedimento puntella l'obiettivo di raggiungere almeno 4,25 GW di nuova potenza al 2030 ridand…"
-  },
-  {
-   "titolo": "PPC Group brings Greece’s first four-hour battery online",
+   "titolo": "FRV Australia secures 1.2 GWh battery storage deal",
    "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/09/ppc-group-brings-greeces-first-four-hour-battery-online/",
-   "uscita": "2026-12-09",
-   "dove": "Grecia",
-   "sommario": "Greek utility Public Power Corporation (PPC) has commissioned a 50 MW / 200 MWh battery energy storage system (BESS) at a former coal plant. The post PPC Group brings Greece’s first four-hour battery online appeared first on Energy Storage ."
+   "link": "https://www.ess-news.com/2026/12/10/frv-australia-secures-1-2-gwh-battery-storage-deal/",
+   "uscita": "2026-12-10",
+   "dove": "Spagna",
+   "sommario": "Spanish renewable energy developer FRV Australia has secured a long-term energy service agreement (LTESA) from the New South Wales government for its 140 MW / 1.2 GWh Goonumbla battery energy storage system (BESS), one of five storage projects awarded agreements under the state's Electricity Infrastructure Roadmap Tend…"
+  },
+  {
+   "titolo": "Flessibilità locale, le prime lezioni delle sperimentazioni italiane",
+   "fonte": "QualEnergia",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/flessibilita-locale-prime-lezioni-sperimentazioni-italiane/",
+   "uscita": "2026-12-10",
+   "dove": "Milano",
+   "sommario": "Dei 10,75 MW di flessibilità richiesti da E-Distribuzione nelle gare del 2026, solo 2,2 sono stati contrattualizzati poiché molte delle utenze candidate dagli operatori non sono connesse alle porzioni di rete su cui serve intervenire. Intanto, a Milano, Unareti è arrivata quest’estate ad attivare fino a 30 MW, secondo …"
+  },
+  {
+   "titolo": "Fotovoltaico, nuovi record di efficienza: silicio e tandem",
+   "fonte": "QualEnergia",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/fotovoltaico-nuovi-record-efficienza-silicio-tandem/",
+   "uscita": "2026-12-10",
+   "dove": "Italia",
+   "sommario": "Il fotovoltaico al silicio continua a guadagnare efficienza, con celle che convertono in elettricità fino al 28,3% dell’energia solare incidente, mentre l’abbinamento con le perovskiti ha portato il rendimento delle celle tandem al 35,5%, aprendo margini di miglioramento più ampi di quelli della tecnologia oggi dominan…"
+  },
+  {
+   "titolo": "Auto elettriche record, in Cina doppiano quelle a combustione e ibride",
+   "fonte": "Rinnovabili.it",
+   "link": "https://www.rinnovabili.it/mobilita/automotive/per-la-prima-volta-quota-auto-elettriche-supera-ibride-e-combustioneauto-elettriche-record-in-cina-un-numero-mai-visto-prima/",
+   "uscita": "2026-12-10",
+   "dove": "Italia",
+   "sommario": "In un anno, i veicoli elettrici hanno rappresentato il 41% delle nuove immatricolazioni in Cina, contro il 40% delle vetture a combustione e ibride convenzional. L'articolo Auto elettriche record, in Cina doppiano quelle a combustione e ibride proviene da Rinnovabili ."
   }
  ]
 }
