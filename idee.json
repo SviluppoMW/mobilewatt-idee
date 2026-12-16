@@ -1,45 +1,45 @@
 {
- "data": "2026-12-14",
+ "data": "2026-12-16",
  "idee": [
   {
-   "titolo": "EU bank lends $200 million for 400 MW of batteries in Chile",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/14/eu-bank-lends-200-million-for-400-mw-of-batteries-in-chile/",
-   "uscita": "2026-12-14",
-   "dove": "Italia",
-   "sommario": "The European Investment Bank (EIB) says it has signed a $200 million loan with Enel Chile to help fund three utility-scale battery projects in northern Chile and distribution grid upgrades in Santiago. The post EU bank lends $200 million for 400 MW of batteries in Chile appeared first on Energy Storage ."
-  },
-  {
-   "titolo": "Emilia-Romagna, ecco il Tavolo regionale per coordinare lo sviluppo di FER e reti",
-   "fonte": "Rinnovabili.it",
-   "link": "https://www.rinnovabili.it/energia/infrastrutture/emilia-romagna-tavolo-regionale-per-rinnovabili-reti-elettriche/",
-   "uscita": "2026-12-14",
-   "dove": "Emilia",
-   "sommario": "La Giunta regionale dell’Emilia-Romagna istituisce un Tavolo di coordinamento per monitorare lo sviluppo degli impianti rinnovabili, affrontare le criticità di connessione alla rete elettrica e rafforzare il raccordo tra istituzioni e gestori delle infrastrutture. Ne faranno parte Terna, i principali distributori elett…"
-  },
-  {
-   "titolo": "Ricercatori sviluppano moduli fotovoltaici tandem perovskite-organico con efficienza del 12,32% e trasparenza al 29,61%",
+   "titolo": "CER fotovoltaiche, un algoritmo individua numero e tipologia dei soci ideali",
    "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/14/ricercatori-sviluppano-moduli-fotovoltaici-tandem-perovskite-organico-con-efficienza-del-1232-e-trasparenza-al-2961/",
-   "uscita": "2026-12-14",
-   "dove": "Italia",
-   "sommario": "Una ricerca internazionale a cui ha partecipato il CNR italiano ha sviluppato moduli fotovoltaici tandem che combinano perovskite e materiali organici. La ricercatrice Jessica Barichello spiega a pv magazine Italia i risultati dei test di stabilità e le sfide da superare prima di arrivare sul mercato."
+   "link": "https://www.pv-magazine.it/2026/12/15/cer-fotovoltaiche-un-algoritmo-individua-numero-e-tipologia-dei-soci-ideali/",
+   "uscita": "2026-12-15",
+   "dove": "Padova",
+   "sommario": "Un gruppo di ricerca dell’Università di Padova propone di invertire il processo di progettazione delle comunità energetiche rinnovabili (CER): partire dalla produzione fotovoltaica per individuare il numero e la tipologia ottimali dei consumatori. A pv magazine Italia gli autori anticipano i risultati di un secondo stu…"
   },
   {
-   "titolo": "Buseto Palizzolo (TP) è il primo Comune ad aderire alla Fondazione Energie Comuni ETS",
+   "titolo": "Fotovoltaico e BESS, a Dubai record mondiale per il costo livellato dell’energia: 0,02485 $/kWh",
+   "fonte": "Rinnovabili.it",
+   "link": "https://www.rinnovabili.it/energia/fotovoltaico/fotovoltaico-bess-dubai-lcoe-record-002485-kwh/",
+   "uscita": "2026-12-15",
+   "dove": "Italia",
+   "sommario": "DEWA seleziona Masdar come offerente preferenziale per la settima fase del Mohammed bin Rashid Al Maktoum Solar Park. Il progetto da 3,2 GW fotovoltaici e 1,6 GW di batterie ha raggiunto un costo livellato dell'energia (LCOE) record di 0,02485 dollari/kWh, con investimenti previsti per 2,98 miliardi di dollari. L'artic…"
+  },
+  {
+   "titolo": "Hergo Renewables ottiene finanziamento da 70 milioni per 93 MW di progetti fotovoltaici in Italia",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/15/hergo-renewables-ottiene-finanziamento-da-70-milioni-per-93-mw-di-progetti-fotovoltaici-in-italia/",
+   "uscita": "2026-12-15",
+   "dove": "Foggia",
+   "sommario": "L'agrivoltaico rappresenta l'86% del portafoglio, grazie soprattutto a un progetto a Foggia da 66 MW."
+  },
+  {
+   "titolo": "Global BC Summit 2026: innovazione tecnologica e nuove prospettive per il fotovoltaico",
    "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/articoli/buseto-palizzolo-primo-comune-aderire-fondazione-energie-comuni-ets/",
-   "uscita": "2026-12-14",
+   "link": "https://www.qualenergia.it/articoli/global-bc-summit-2026-innovazione-tecnologica-e-nuove-prospettive-fotovoltaico/",
+   "uscita": "2026-12-15",
    "dove": "Italia",
-   "sommario": "Il Comune di Buseto Palizzolo, in provincia di Trapani, è il primo ente comunale ad aderire alla Fondazione Energie Comuni ETS, nata per favorire la diffusione delle Comunità Energetiche Rinnovabili (CER) e generare benefici economici e sociali per i territori. L’adesione è legata all’impianto fotovoltaico da 770 kW, g…"
+   "sommario": "Si è da pochi giorni concluso a Berlino il Global BC Summit 2026, che ha riunito oltre 300 rappresentanti di istituti di ricerca, aziende produttrici, organismi di certificazione e collaudo, nonché sviluppatori e gestori di impianti fotovoltaici. Nel corso delle tre giornate, i partecipanti hanno approfondito i più rec…"
   },
   {
-   "titolo": "SPC Energy establishes production of cylindrical sodium-ion battery cells in Germany",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/14/spc-energy-establishes-production-of-cylindrical-sodium-ion-battery-cells-in-germany/",
-   "uscita": "2026-12-14",
-   "dove": "Germania",
-   "sommario": "The 130 million euro investment for setting up industrial production aims to achieve a start in the first quarter of 2028, with a capacity of around 1 GWh. The post SPC Energy establishes production of cylindrical sodium-ion battery cells in Germany appeared first on Energy Storage ."
+   "titolo": "Cer nelle aree industriali 4 milioni dalla Regione Lazio",
+   "fonte": "Vaielettrico",
+   "link": "https://www.vaielettrico.it/cer-nelle-aree-industriali-4-milioni-dalla-regione-lazio/",
+   "uscita": "2026-12-15",
+   "dove": "Lazio",
+   "sommario": "La Regione Lazio mette sul piatto 3,95 milioni per sostenere la nascita e lo sviluppo delle Comunità Energetiche… L'articolo Cer nelle aree industriali 4 milioni dalla Regione Lazio proviene da Vaielettrico ."
   }
  ]
 }
