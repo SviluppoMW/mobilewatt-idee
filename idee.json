@@ -1,45 +1,45 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "idee": [
   {
-   "titolo": "Trento, nuovo accordo quadriennale per il Digital Innovation Hub",
-   "fonte": "Il Sole 24 Ore economia",
-   "link": "https://www.ilsole24ore.com/art/trento-nuovo-accordo-quadriennale-il-digital-innovation-hub-AJP34DnC",
-   "uscita": "2026-12-16",
-   "dove": "Trento",
-   "sommario": "Confindustria Trento e Fondazione HIT – Hub Innovazione Trentino rinnovano la propria intesa per lo sviluppo del DIH, il Digital Innovation Hub Trentino, confermando il comune impegno a sostenere la..."
-  },
-  {
-   "titolo": "Fotovoltaico e BESS, a Dubai record mondiale per il costo livellato dell’energia: 0,02485 $/kWh",
-   "fonte": "Rinnovabili.it",
-   "link": "https://www.rinnovabili.it/energia/fotovoltaico/fotovoltaico-bess-dubai-lcoe-record-002485-kwh/",
-   "uscita": "2026-12-15",
-   "dove": "Italia",
-   "sommario": "DEWA seleziona Masdar come offerente preferenziale per la settima fase del Mohammed bin Rashid Al Maktoum Solar Park. Il progetto da 3,2 GW fotovoltaici e 1,6 GW di batterie ha raggiunto un costo livellato dell'energia (LCOE) record di 0,02485 dollari/kWh, con investimenti previsti per 2,98 miliardi di dollari. L'artic…"
-  },
-  {
-   "titolo": "Mitnetz signs flexible grid deals for four German batteries totaling 295 MW",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/16/mitnetz-signs-flexible-grid-deals-for-four-german-batteries-totaling-295-mw/",
-   "uscita": "2026-12-16",
-   "dove": "Germania",
-   "sommario": "German distribution grid operator Mitnetz Strom has signed flexible connection agreements (FCAs) for four standalone battery energy storage projects totaling 295 MW in Saxony and Saxony-Anhalt, with the first systems scheduled to begin operation in January 2027. The post Mitnetz signs flexible grid deals for four Germa…"
-  },
-  {
-   "titolo": "Da gennaio a novembre installati 6,3 GW di fotovoltaico in Italia",
+   "titolo": "Abruzzo nuova frontiera per investimenti fotovoltaici in media tensione?",
    "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/16/da-gennaio-a-novembre-installati-63-gw-di-fotovoltaico-in-italia/",
-   "uscita": "2026-12-16",
-   "dove": "Italia",
-   "sommario": "Dai dati Terna emerge che le installazioni di fotovoltaico negli 11 mesi hanno quasi raggiunto la totalità del 2025 (6,4 GW) e avvicinano la soglia dei 50 GW di solare installato (49,8 GW)."
+   "link": "https://www.pv-magazine.it/2026/12/17/abruzzo-nuova-frontiera-per-investimenti-fotovoltaici-in-media-tensione/",
+   "uscita": "2026-12-17",
+   "dove": "Abruzzo",
+   "sommario": "\"Il centro Italia presenta delle opportunità ottime di sviluppo poiché bilancia bene nei nostri occhi gli elementi chiave – il costo dei terreni, l’irraggiamento e le connessioni disponibili. Per noi che siamo interessati allo sviluppo di progetti in media tensione, l’Abruzzo è un ottimo target\", ha detto Patrick Donat…"
   },
   {
-   "titolo": "Fer e nucleare, le ambizioni di Pichetto e le tante risposte che mancano",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/fer-nucleare-ambizioni-pichetto-tante-risposte-mancano/",
-   "uscita": "2026-12-16",
+   "titolo": "Ember co-founder announces long-duration battery company, plans UK manufacturing",
+   "fonte": "ESS News",
+   "link": "https://www.ess-news.com/2026/12/17/ember-co-founder-announces-long-duration-battery-company-plans-uk-manufacturing/",
+   "uscita": "2026-12-17",
+   "dove": "Regno Unito",
+   "sommario": "UK startup Yolk plans to develop 100-hour containerized batteries in Surrey, England. Think tank co-founder Dave Jones tells ESS News the company expects to have a pilot in October 2027. The post Ember co-founder announces long-duration battery company, plans UK manufacturing appeared first on Energy Storage ."
+  },
+  {
+   "titolo": "Quanto produrrebbero i tetti della Capitale con il fotovoltaico? Due studi a confronto",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/17/quanto-produrrebbero-i-tetti-della-capitale-con-il-fotovoltaico-due-studi-a-confronto/",
+   "uscita": "2026-12-17",
+   "dove": "Roma",
+   "sommario": "Una ricerca sulle 27 capitali dell’Unione europea stima per Roma 1.420 MW di fotovoltaico sui tetti. Il confronto con la mappatura di Roma Capitale e Aess evidenzia il peso delle superfici considerate e delle diverse basi di consumo. Una semplificazione di pv magazine Italia quantifica inoltre la produzione potenziale …"
+  },
+  {
+   "titolo": "Italy installs 6.3 GW of solar in first 11 months of 2026",
+   "fonte": "pv magazine",
+   "link": "https://www.pv-magazine.com/2026/12/17/italy-installs-6-3-gw-of-solar-in-first-11-months-of-2026/",
+   "uscita": "2026-12-17",
    "dove": "Italia",
-   "sommario": "Bisogna alzare gli obiettivi sulle rinnovabili, ma non si sa ancora di quanto né come, mentre potrebbe essere giustificato discostarsi dal Pniec nelle previsioni sui consumi di gas, come fatto negli scenari Snam-Terna, bacchettati da Arera. Intanto, sui decreti Fer 2 e Fer Z ancora non ci sono certezze sui tempi, il nu…"
+   "sommario": "Italy added 6.32 GW of solar capacity from January to November 2026, nearly matching the 6.4 GW installed throughout 2025, according to grid operator Terna. The country's cumulative installed solar capacity reached 49.8 GW. The post Italy installs 6.3 GW of solar in first 11 months of 2026 appeared first on pv magazine…"
+  },
+  {
+   "titolo": "EU funds road, air and maritime transport research with €184 million",
+   "fonte": "electrive",
+   "link": "https://www.electrive.com/2026/12/16/eu-funds-road-air-and-maritime-transport-research-with-e184-million/",
+   "uscita": "2026-12-16",
+   "dove": "Europa",
+   "sommario": "The European Commission has launched two new funding calls under its Horizon Europe research and innovation program. A total of €184 million is available. Research priorities include electric drives for heavy-duty vehicles, zero-emission coaches, and novel battery technologies."
   }
  ]
 }
