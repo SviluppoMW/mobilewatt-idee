@@ -1,45 +1,45 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "idee": [
   {
-   "titolo": "Campania, aperto il bando da 100 milioni per innovazione e nuova occupazione",
-   "fonte": "Il Sole 24 Ore economia",
-   "link": "https://www.ilsole24ore.com/art/campania-aperto-bando-100-milioni-innovazione-e-nuova-occupazione-AJzyoGtC",
-   "uscita": "2026-12-22",
-   "dove": "Campania",
-   "sommario": "Via libera a incentivi per 100 milioni destinati alle imprese campane: la Regione Campania vuole sostenere investimenti ad alto contenuto innovativo e accompagnare lo sviluppo dei settori strategici per il..."
-  },
-  {
-   "titolo": "L’accumulo sodio-ione entra nel mercato cinese dei data center",
-   "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/22/sodium-ion-battery-storage-enters-chinas-data-center-market/",
-   "uscita": "2026-12-22",
-   "dove": "Italia",
-   "sommario": "Benan Energy ha installato un sistema da 4,5 MW/9,44 MWh che combina la gestione dei costi dell'elettricità con la risposta alla domanda della rete (demand response)."
-  },
-  {
-   "titolo": "Storage, rallenta il calo dei prezzi mentre cresce la domanda",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/storage-rallenta-calo-prezzi-mentre-cresce-domanda/",
-   "uscita": "2026-12-22",
-   "dove": "Italia",
-   "sommario": "Rallenta la riduzione dei costi dei sistemi di accumulo a batteria nel mondo. Nel 2026 il prezzo medio globale dei sistemi chiavi in mano è sceso a 109 $/kWh (-9% rispetto al 2025), dopo una contrazione del 31% registrata lo scorso anno. La frenata è legata al rincaro delle batterie agli ioni di litio, in […] The post …"
-  },
-  {
-   "titolo": "OX2 starts on 240 MWh solar-plus-storage hybrid in Sweden with Longi BESS",
+   "titolo": "Italy awards 12 GW of battery storage in record 2028 Capacity Market auction [UPDATED]",
    "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/22/ox2-starts-on-240-mwh-solar-plus-storage-hybrid-in-sweden-with-longi-bess/",
-   "uscita": "2026-12-22",
-   "dove": "Svezia",
-   "sommario": "Swedish developer OX2 has reached final investment decision on its 88 MWp solar and 60 MW / 240 MWh battery project in Sweden’s SE3 bidding zone, backed by a hybrid PPA with Statkraft and a 25-year service deal with Longi. The post OX2 starts on 240 MWh solar-plus-storage hybrid in Sweden with Longi BESS appeared first…"
+   "link": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
+   "uscita": "2026-12-23",
+   "dove": "Italia",
+   "sommario": "Battery energy storage systems captured roughly 70% of all newly contracted capacity in Terna's 2028 Capacity Market auction, though fierce competition from projects excluded from the MACSE tender crushed southern clearing prices. The post Italy awards 12 GW of battery storage in record 2028 Capacity Market auction [UP…"
   },
   {
-   "titolo": "Fer X, assegnati 5,1 GW: prezzi in rialzo e primo test dei coefficienti zonali",
+   "titolo": "Capacity market 2028, assegnati 44 GW. Record per le batterie",
    "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/fer-x-assegnati-51-gw-prezzi-rialzo-primo-test-coefficienti-zonali/",
-   "uscita": "2026-12-22",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/capacity-market-2028-assegnati-44-gw-record-nuova-capacita/",
+   "uscita": "2026-12-23",
    "dove": "Italia",
-   "sommario": "Il Gse ha pubblicato oggi, 22 dicembre, le graduatorie della prima tornata di aste del Fer X definitivo: assegnati 5.091 MW a 386 dei 494 progetti in gara, coprendo quasi il 99% dei contingenti massimi a bando (in basso i documenti). Le richieste sfioravano i 6 GW. Al fotovoltaico ordinario vanno 3.414 MW (320 interven…"
+   "sommario": "Sono stati assegnati circa 44 GW nell’asta madre del capacity market con anno di consegna 2028, svolta da Terna il 21 e 22 dicembre. A trainare le nuove aggiudicazioni sono gli accumuli elettrochimici, con 12 GW di potenza nominale. Secondo gli esiti pubblicati dal gestore di rete (allegati in basso), sono stati contra…"
+  },
+  {
+   "titolo": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+   "fonte": "pv magazine",
+   "link": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+   "uscita": "2026-12-23",
+   "dove": "Italia",
+   "sommario": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and €71.418/MWh for projects qualifying under the Net Zero Industry Act (NZIA). The post Italy awards 5 G…"
+  },
+  {
+   "titolo": "Sonnedix compra da Sphera Energy impianto BESS da 250 MW in provincia di Roma",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/23/sonnedix-compra-da-sphera-energy-impianto-bess-da-250-mw-in-provincia-di-roma/",
+   "uscita": "2026-12-23",
+   "dove": "Roma",
+   "sommario": "Sonnedix ha comprato, nel 2026, progetti BESS da Sphera Energy per oltre 2GWh."
+  },
+  {
+   "titolo": "Rinnovabili, batterie e auto elettriche: le nuove traiettorie della transizione energetica",
+   "fonte": "QualEnergia",
+   "link": "https://www.qualenergia.it/articoli/rinnovabili-batterie-auto-elettriche-nuove-traiettorie-transizione-energetica/",
+   "uscita": "2026-12-23",
+   "dove": "Italia",
+   "sommario": "Il calo previsto delle nuove installazioni fotovoltaiche, le nuove frontiere delle batterie allo stato solido, la crescita della domanda globale di inverter, le incertezze dell’eolico offshore, le vendite in aumento di veicoli elettrici e altro ancora. Il 2026 si sta per chiudere con diversi dati utili per capire come …"
   }
  ]
 }
