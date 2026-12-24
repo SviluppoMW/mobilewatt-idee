@@ -1,45 +1,45 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-24",
  "idee": [
   {
-   "titolo": "Italy awards 12 GW of battery storage in record 2028 Capacity Market auction [UPDATED]",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
-   "uscita": "2026-12-23",
-   "dove": "Italia",
-   "sommario": "Battery energy storage systems captured roughly 70% of all newly contracted capacity in Terna's 2028 Capacity Market auction, though fierce competition from projects excluded from the MACSE tender crushed southern clearing prices. The post Italy awards 12 GW of battery storage in record 2028 Capacity Market auction [UP…"
-  },
-  {
-   "titolo": "Capacity market 2028, assegnati 44 GW. Record per le batterie",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/capacity-market-2028-assegnati-44-gw-record-nuova-capacita/",
-   "uscita": "2026-12-23",
-   "dove": "Italia",
-   "sommario": "Sono stati assegnati circa 44 GW nell’asta madre del capacity market con anno di consegna 2028, svolta da Terna il 21 e 22 dicembre. A trainare le nuove aggiudicazioni sono gli accumuli elettrochimici, con 12 GW di potenza nominale. Secondo gli esiti pubblicati dal gestore di rete (allegati in basso), sono stati contra…"
-  },
-  {
-   "titolo": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+   "titolo": "Italy awards 12 GW of battery storage in record capacity auction",
    "fonte": "pv magazine",
-   "link": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+   "link": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
    "uscita": "2026-12-23",
    "dove": "Italia",
-   "sommario": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and €71.418/MWh for projects qualifying under the Net Zero Industry Act (NZIA). The post Italy awards 5 G…"
+   "sommario": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy awards 12 GW of batt…"
   },
   {
-   "titolo": "Sonnedix compra da Sphera Energy impianto BESS da 250 MW in provincia di Roma",
+   "titolo": "Capacity Market 2028: l’asta dei record",
    "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/23/sonnedix-compra-da-sphera-energy-impianto-bess-da-250-mw-in-provincia-di-roma/",
-   "uscita": "2026-12-23",
-   "dove": "Roma",
-   "sommario": "Sonnedix ha comprato, nel 2026, progetti BESS da Sphera Energy per oltre 2GWh."
-  },
-  {
-   "titolo": "Rinnovabili, batterie e auto elettriche: le nuove traiettorie della transizione energetica",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/articoli/rinnovabili-batterie-auto-elettriche-nuove-traiettorie-transizione-energetica/",
+   "link": "https://www.pv-magazine.it/2026/12/23/capacity-market-2028-lasta-dei-record/",
    "uscita": "2026-12-23",
    "dove": "Italia",
-   "sommario": "Il calo previsto delle nuove installazioni fotovoltaiche, le nuove frontiere delle batterie allo stato solido, la crescita della domanda globale di inverter, le incertezze dell’eolico offshore, le vendite in aumento di veicoli elettrici e altro ancora. Il 2026 si sta per chiudere con diversi dati utili per capire come …"
+   "sommario": "La prima asta Macse ha aggiudicato 10 GWh di capacità BESS, la seconda asta Macse 16 GWh, mentre il Capacity Market 2028 ha aggiudicato 12 GW di potenza nominale. Si tratta di un record dopo l'altro."
+  },
+  {
+   "titolo": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
+   "fonte": "Il Sole 24 Ore economia",
+   "link": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC",
+   "uscita": "2026-12-24",
+   "dove": "Italia",
+   "sommario": "I tre annunci arrivano all’indomani dell’asta record di Terna per il 2028. Il 22 dicembre il gestore della rete elettrica nazionale ha infatti assegnato più di 44 GW sul mercato..."
+  },
+  {
+   "titolo": "Rinnovabili, la proposta della Sardegna sulle compensazioni",
+   "fonte": "QualEnergia",
+   "link": "https://www.qualenergia.it/pro/articoli-pro/rinnovabili-proposta-sardegna-compensazioni/",
+   "uscita": "2026-12-23",
+   "dove": "Sardegna",
+   "sommario": "La Sardegna ha avviato un percorso per definire le compensazioni territoriali e ambientali derivanti dall’installazione di impianti alimentati da fonti rinnovabili. Il 22 dicembre in Consiglio regionale, infatti, è stata illustrata la proposta di legge n. 244 presentata da sei esponenti del M5S (disponibile in basso). …"
+  },
+  {
+   "titolo": "Avalon revives 130 MW green hydrogen project in Spain",
+   "fonte": "pv magazine",
+   "link": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+   "uscita": "2026-12-24",
+   "dove": "Spagna",
+   "sommario": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first on pv magazine Global…"
   }
  ]
 }
