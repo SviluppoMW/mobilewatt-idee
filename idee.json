@@ -1,45 +1,45 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "idee": [
   {
-   "titolo": "Connessioni, decadenze dall’11 gennaio e open season entro il 1° marzo",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/connessioni-decadenze-11-gennaio-open-season-entro-1-marzo/",
-   "uscita": "2026-12-30",
-   "dove": "Italia",
-   "sommario": "Già a gennaio chi perde la soluzione di connessione alla rete di Terna saprà quali alternative ha. Per sceglierne una nuova dovrà aspettare l’apertura della prima open season, prevista entro il 1° marzo 2027. Per le decadenze Arera ha fissato la data dell’11 gennaio. Sono interessati i progetti di impianti a rinnovabil…"
-  },
-  {
-   "titolo": "Progetti esemplari, in arrivo bando da 3,5 milioni di euro in Puglia",
+   "titolo": "Invitalia stanzia 285,7 milioni a fondo perduto a Eni Storage Systems per fabbrica BESS di Brindisi",
    "fonte": "pv magazine Italia",
-   "link": "https://www.pv-magazine.it/2026/12/30/progetti-esemplari-in-arrivo-bando-da-35-milioni-di-euro-in-puglia/",
+   "link": "https://www.pv-magazine.it/2026/12/30/invitalia-stanzia-2857-milioni-a-fondo-perduto-a-eni-storage-systems-per-fabbrica-bess-di-brindisi/",
    "uscita": "2026-12-30",
-   "dove": "Puglia",
-   "sommario": "Le iniziative finanziate dovranno essere abbinate a sistemi di accumulo e connesse a comunità energetiche rinnovabili (CER)."
+   "dove": "Brindisi",
+   "sommario": "Il programma prevede investimenti complessivi per 812 milioni di euro da parte della joint venture tra Eni Industrial Evolution e FIB."
   },
   {
-   "titolo": "PPC to acquire 2 GWh of Metlen batteries in southeastern Europe",
+   "titolo": "Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind",
+   "fonte": "Il Sole 24 Ore economia",
+   "link": "https://www.ilsole24ore.com/art/accordo-lendlease-principia-si-riprende-112mila-mq-quartiere-mind-AJKia00C",
+   "uscita": "2026-12-30",
+   "dove": "Milano",
+   "sommario": "Principia e Lendlease hanno chiuso un accordo che apre una nuova fase di sviluppo di Mind, Milano Innovation District, grazie al quale Principia assume la piena proprietà di aree per..."
+  },
+  {
+   "titolo": "South Korean investors buy into Australian solar park with 220 MWh BESS",
    "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/29/ppc-to-acquire-2-gwh-of-metlen-batteries-in-southeastern-europe/",
-   "uscita": "2026-12-29",
-   "dove": "Grecia",
-   "sommario": "Greek utility PPC is taking full control of battery projects in advanced construction, bringing them onto its books in 2027. The post PPC to acquire 2 GWh of Metlen batteries in southeastern Europe appeared first on Energy Storage ."
+   "link": "https://www.ess-news.com/2026/12/31/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+   "uscita": "2026-12-31",
+   "dove": "Danimarca",
+   "sommario": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy's 130 MW Winton North solar park and 220 MWh battery in Australia. The post South Korean investors buy into Australian solar park with 220 MWh BESS appeared first on Energy Storage ."
   },
   {
-   "titolo": "Connessioni, Terna propone allacciamenti su palo per impianti fino a 650 MW",
-   "fonte": "QualEnergia",
-   "link": "https://www.qualenergia.it/pro/articoli-pro/connessioni-rete-terna-propone-allacciamenti-palo-impianti-fino-650-mw/",
-   "uscita": "2026-12-29",
+   "titolo": "Swatten presenta un sistema di accumulo C&I da 120 kWh",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/30/swatten-unveils-120-kwh-ci-battery-storage-system/",
+   "uscita": "2026-12-30",
    "dove": "Italia",
-   "sommario": "Collegare un grande impianto fotovoltaico, un parco eolico o un sistema di accumulo a una linea ad alta tensione esistente, senza dover costruire una nuova stazione elettrica, installando le apparecchiature direttamente sui sostegni dell’elettrodotto. È una delle possibilità che si aprirebbero con le modifiche al Codic…"
+   "sommario": "Il produttore cinese Swatten ha lanciato un sistema di accumulo a batteria raffreddato ad aria, nelle versioni da 100,45 kWh e 120,54 kWh, scalabile fino a 482 kWh."
   },
   {
-   "titolo": "French battery developer secures €225 million for 460 MW rollout",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2026/12/29/french-battery-developer-secures-e225-million-for-460-mw-rollout/",
-   "uscita": "2026-12-29",
-   "dove": "Francia",
-   "sommario": "French battery storage developer NW has secured more than €225 million ($239.9 million) in project financing from Crédit Agricole and BPCE Group to deploy 400 battery units in France and Finland, totaling approximately 460 MW and 1.1 GWh, by June 2027. The post French battery developer secures €225 million for 460 MW r…"
+   "titolo": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+   "fonte": "pv magazine",
+   "link": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "uscita": "2026-12-31",
+   "dove": "Spagna",
+   "sommario": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, although financing and…"
   }
  ]
 }
