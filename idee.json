@@ -1,45 +1,45 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "idee": [
   {
-   "titolo": "Italy awards €285.7 million grant for 8 GWh battery factory",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2027/01/01/italy-awards-e285-7-million-grant-for-8-gwh-battery-factory/",
-   "uscita": "2027-01-01",
-   "dove": "Brindisi",
-   "sommario": "Invitalia has approved €385 million ($405.9 million) in incentives for Eni Storage Systems' planned battery manufacturing facility in Brindisi, including €285.7 million in grants and €99.3 million in subsidized financing. The post Italy awards €285.7 million grant for 8 GWh battery factory appeared first on Energy Stor…"
-  },
-  {
-   "titolo": "Italian capacity market winners detail awards ahead of Terna report",
-   "fonte": "pv magazine",
-   "link": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+   "titolo": "Terna pubblica disciplina transitoria per connessioni di RES e BESS onshore",
+   "fonte": "pv magazine Italia",
+   "link": "https://www.pv-magazine.it/2026/12/31/terna-pubblica-disciplina-transitoria-per-connessioni-di-res-e-bess-onshore/",
    "uscita": "2026-12-31",
    "dove": "Italia",
-   "sommario": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners. The post Italian capacity market winners detail awards ahead of Terna report appeared first on pv magazine Global ."
+   "sommario": "\"La Disciplina definisce le modalità attuative del nuovo modello di gestione delle connessioni alla Rete di Trasmissione Nazionale (RTN) per il periodo transitorio\", si legge sul sito di Terna."
   },
   {
-   "titolo": "Monopattini a Roma, prima dello stop la parola agli esperti",
-   "fonte": "Vaielettrico",
-   "link": "https://www.vaielettrico.it/monopattini-a-roma-prima-dello-stop-la-parola-agli-esperti/",
-   "uscita": "2026-12-30",
-   "dove": "Roma",
-   "sommario": "Gualtieri istituisce una commissione tecnico-scientifica sulla sicurezza di monopattini e biciclette. Valuterà anche gli effetti di un’eventuale chiusura… L'articolo Monopattini a Roma, prima dello stop la parola agli esperti proviene da Vaielettrico ."
-  },
-  {
-   "titolo": "Germany’s year of battery grid fee rules ends with a capacity price",
-   "fonte": "ESS News",
-   "link": "https://www.ess-news.com/2027/01/01/germanys-year-of-battery-grid-fee-rules-ends-with-a-capacity-price/",
-   "uscita": "2027-01-01",
-   "dove": "Germania",
-   "sommario": "Germany has settled a year of successive drafts with a capacity-based grid charge for batteries from 2029, while only projects past a Dec. 31 investment cutoff keep their exemption. The post Germany’s year of battery grid fee rules ends with a capacity price appeared first on Energy Storage ."
-  },
-  {
-   "titolo": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+   "titolo": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
    "fonte": "pv magazine",
-   "link": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+   "link": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
    "uscita": "2027-01-01",
-   "dove": "Danimarca",
-   "sommario": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia. The post South Korean investors buy into Australian solar park with 220 MWh BESS appeared first on pv magazine Global ."
+   "dove": "Grecia",
+   "sommario": "Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums. The post Greece installs record 2.9 GW of solar in first 10 months of 2026 appeared first on pv magazine Global ."
+  },
+  {
+   "titolo": "Assolombarda, Ferraris nuovo direttore generale",
+   "fonte": "Il Sole 24 Ore economia",
+   "link": "https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-AJkn8H2C",
+   "uscita": "2027-01-02",
+   "dove": "Italia",
+   "sommario": "Innovazione, trasformazione digitale, internazionalizzazione . Sono i pilastri centrali della nuova direzione di Assolombarda, assegnata a Cristian Ferraris. Nomina deliberata dal Consiglio di Presidenza del 14 dicembre scorso con decorrenza dal..."
+  },
+  {
+   "titolo": "Saldi al via, affari fino a 6 miliardi",
+   "fonte": "Il Sole 24 Ore economia",
+   "link": "https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-AJ1FJK2C",
+   "uscita": "2027-01-02",
+   "dove": "Italia",
+   "sommario": "Scatta martedì 5 gennaio la stagione dei saldi invernali, primo banco di prova per i consumi delle famiglie italiane nel 2027. Ad anticipare di tre giorni l’appuntamento sarà la Valle..."
+  },
+  {
+   "titolo": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
+   "fonte": "CleanTechnica",
+   "link": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+   "uscita": "2026-12-31",
+   "dove": "Europa",
+   "sommario": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027. The post China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In appeared first on CleanTechnica ."
   }
  ]
 }
